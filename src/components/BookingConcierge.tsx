@@ -108,8 +108,30 @@ export function BookingConcierge() {
 
   return (
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-      {/* Left Column: CNN / Broadcast Media Desk & Direct Concierge */}
+      {/* Left Column: Virtual Office, CNN / Broadcast Media Desk & Direct Concierge */}
       <div className="lg:col-span-5 space-y-6">
+        {/* Carla Wilson's Virtual Office Card */}
+        <div className="crystal-card-gold overflow-hidden rounded-3xl p-3">
+          <div className="relative overflow-hidden rounded-2xl bg-[#08080A]">
+            <img
+              src="/images/carla-virtual-office.webp"
+              alt="Carla Wilson's executive virtual office featuring a glass and gold desk, Beyond Survival portrait, and Alone Focused Strategic plaque"
+              className="aspect-[4/4.4] w-full object-cover object-center"
+            />
+            <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#08080A] via-[#08080A]/75 to-transparent p-5 pt-14">
+              <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#C9A44C]">
+                Executive Studio &amp; Virtual Office
+              </span>
+              <p className="mt-1 font-display text-2xl font-semibold text-[#F5F2EB]">
+                Inside Carla Wilson&apos;s Virtual Office
+              </p>
+              <p className="mt-1 text-xs text-[#A6A39B]">
+                Alone. Focused. Strategic. Connecting live for remote CNN interviews, virtual workshops, and voyage briefings.
+              </p>
+            </div>
+          </div>
+        </div>
+
         <div className="crystal-card rounded-3xl p-8 space-y-6">
           <div className="flex items-center justify-between gap-3">
             <span className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.18em] text-[#C9A44C]">

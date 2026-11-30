@@ -9,12 +9,14 @@ import {
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { CrystalDiamondRule } from "@/components/CrystalQueenMark";
+import { EarlyHardenFeature } from "@/components/EarlyHardenFeature";
 import { MeditationShowcase } from "@/components/MeditationShowcase";
 import { CruiseShowcase } from "@/components/CruiseShowcase";
 import { LegacyMediaPlayer } from "@/components/LegacyMediaPlayer";
 import { TourShowcase } from "@/components/TourShowcase";
 import { StorySampler } from "@/components/StorySampler";
 import { BookingConcierge } from "@/components/BookingConcierge";
+import { FarewellBand } from "@/components/FarewellBand";
 import { Reveal } from "@/components/Reveal";
 import {
   CREDENTIAL_METRICS,
@@ -125,6 +127,20 @@ export default function HomePage() {
                 </Reveal>
               ))}
             </div>
+          </div>
+        </section>
+
+        {/* =========================================================
+            SECTION 2.5: EARLY VIRAL FEATURE (1.2K+ Hits in 72 Hours)
+           ========================================================= */}
+        <section
+          id="featured"
+          className="border-b border-[#F5F2EB]/[0.08] py-24 lg:py-32"
+        >
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <Reveal>
+              <EarlyHardenFeature />
+            </Reveal>
           </div>
         </section>
 
@@ -411,6 +427,8 @@ export default function HomePage() {
             </Reveal>
           </div>
         </section>
+
+        <FarewellBand />
       </main>
 
       <Footer />

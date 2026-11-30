@@ -89,6 +89,22 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
     caption: "Clean text-free portrait equipped with wireless stage headset for luxury cruise and theater engagements.",
   },
   {
+    id: "virtual-office-studio",
+    title: "Carla Wilson's Virtual Office",
+    category: "Portraits & Stage",
+    src: "/images/carla-virtual-office.webp",
+    alt: "Carla Wilson's virtual office featuring a glass and gold desk, Beyond Survival magazine portrait, and Alone Focused Strategic plaque",
+    caption: "Alone. Focused. Strategic. Virtual studio workspace for remote media commentary, briefings, and workshops.",
+  },
+  {
+    id: "farewell-next-move",
+    title: "Here's to Your Next Move (Farewell Toast)",
+    category: "Meditation & Luxury Travel",
+    src: "/images/carla-farewell-next-move.webp",
+    alt: "Carla Wilson raising a champagne toast in turquoise beside her Your Move book and crystal Queen chess piece",
+    caption: "Here's to your next move and every dream ahead. Signature closing toast from Your Move with Coach Carla.",
+  },
+  {
     id: "paris-editorial-portrait",
     title: "Parisian Window Editorial Portrait",
     category: "Portraits & Stage",
@@ -144,7 +160,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
     category: "Legacy & Credentials",
     src: "/images/hardenian-academy-feature.webp",
     alt: "Official Hardenian Gems Academy feature showing Greg Harden arm-in-arm with Carla Wilson, live speaking photo, and Legacy of Excellence champions",
-    caption: "Official feature uniting Greg Harden, Tom Brady, Michael Phelps, Desmond Howard, Warde Manuel, and Carla Wilson.",
+    caption: "1.2K+ hits on Facebook in 72 hours. Official feature uniting Greg Harden, Tom Brady, Michael Phelps, Desmond Howard, Warde Manuel, and Carla Wilson.",
   },
   {
     id: "hardenian-legacy-supporters",

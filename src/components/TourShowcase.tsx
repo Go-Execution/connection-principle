@@ -22,6 +22,36 @@ const TOUR_REELS = [
       "Highlights from the 2026 Toyota Conference, Friends In Deed, and Carla Wilson's Connection Principle philosophy in motion.",
   },
   {
+    id: "diamonds-manifesto",
+    label: "Diamonds Within",
+    duration: "00:22",
+    src: "/videos/carla-diamonds-within-manifesto.mp4",
+    poster: "/images/diamonds-manifesto-poster.webp",
+    title: "I Facilitate Transformation",
+    caption:
+      "See people beyond their pain, speak truth beyond fear, teach skills beyond limits, and inspire growth beyond their story.",
+  },
+  {
+    id: "diamonds-passport",
+    label: "Trust Your Journey",
+    duration: "00:21",
+    src: "/videos/carla-diamonds-passport-speech.mp4",
+    poster: "/images/diamonds-passport-poster.webp",
+    title: "Become Stronger Than Yesterday",
+    caption:
+      "Progress may be small, but every step forward is a victory. Featuring Carla's custom Your Move travel passport.",
+  },
+  {
+    id: "brand-showcase",
+    label: "Brand Showcase",
+    duration: "00:31",
+    src: "/videos/carla-brand-showcase-reel.mp4",
+    poster: "/images/brand-showcase-poster.webp",
+    title: "Heal Your Thoughts. Performance & Legacy",
+    caption:
+      "Dynamic visual showcase spanning Performance Coaching, Guided Meditation, Hardenian Legacy, and Self-Mastery.",
+  },
+  {
     id: "stage-keynote",
     label: "Keynote Address",
     duration: "00:32",

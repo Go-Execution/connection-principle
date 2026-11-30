@@ -10,6 +10,7 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { PageHeader } from "@/components/PageHeader";
 import { CrystalDiamondRule } from "@/components/CrystalQueenMark";
+import { EarlyHardenFeature } from "@/components/EarlyHardenFeature";
 import { LegacyMediaPlayer } from "@/components/LegacyMediaPlayer";
 import { Reveal } from "@/components/Reveal";
 import {
@@ -54,6 +55,15 @@ export default function AboutPage() {
                 </Reveal>
               ))}
             </div>
+          </div>
+        </section>
+
+        {/* Early Viral Feature (1.2K+ Hits in 72 Hours) */}
+        <section className="border-b border-[#F5F2EB]/[0.08] py-20 lg:py-28">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <Reveal>
+              <EarlyHardenFeature />
+            </Reveal>
           </div>
         </section>
 
