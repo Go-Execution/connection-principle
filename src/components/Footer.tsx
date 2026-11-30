@@ -1,6 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import { CrystalQueenMark } from "./CrystalQueenMark";
+import { SocialLinks } from "./SocialLinks";
 
 export function Footer() {
   return (
@@ -64,9 +65,12 @@ export function Footer() {
               1 (734) 660-4355
             </a>
           </div>
-          <span className="font-mono text-[11px] uppercase tracking-[0.16em] text-[#C9A44C]">
-            2026 / 2027 Cruises & Stages Open
-          </span>
+          <div className="flex flex-wrap items-center gap-5">
+            <SocialLinks variant="footer" />
+            <span className="font-mono text-[11px] uppercase tracking-[0.16em] text-[#C9A44C]">
+              2026 / 2027 Cruises & Stages Open
+            </span>
+          </div>
         </div>
 
         <div className="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-[#A6A39B]">

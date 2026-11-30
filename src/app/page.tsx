@@ -17,6 +17,7 @@ import { TourShowcase } from "@/components/TourShowcase";
 import { StorySampler } from "@/components/StorySampler";
 import { BookingConcierge } from "@/components/BookingConcierge";
 import { FarewellBand } from "@/components/FarewellBand";
+import { SocialLinks } from "@/components/SocialLinks";
 import { Reveal } from "@/components/Reveal";
 import {
   CREDENTIAL_METRICS,
@@ -78,6 +79,11 @@ export default function HomePage() {
                     <Play size={15} weight="fill" className="text-[#C9A44C]" />
                     <span>Watch Movement Reel</span>
                   </a>
+                </div>
+
+                {/* Social Handles */}
+                <div className="pt-1">
+                  <SocialLinks variant="hero" />
                 </div>
               </div>
 
