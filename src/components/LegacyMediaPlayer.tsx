@@ -3,12 +3,12 @@
 import React, { useState } from "react";
 import {
   Play,
-  Television,
   Certificate,
   ShieldStar,
   Trophy,
   X,
   ArrowUpRight,
+  Sparkle,
 } from "@phosphor-icons/react";
 
 interface VideoFeature {
@@ -42,10 +42,10 @@ const VIDEO_FEATURES: VideoFeature[] = [
   {
     id: "times-square-and-stage",
     tag: "NYC TIMES SQUARE & STAGE",
-    title: "Carla Wilson, MSW: NYC Times Square Feature & TED-Style Footage",
-    duration: "Upcoming Footage Slot",
+    title: "Carla Wilson, MSW: Featured in New York Times Square",
+    duration: "Nasdaq & Times Square Campaign",
     description:
-      "Carla's forthcoming New York Times Square book billboard footage and new TED-style keynote stage clips will be featured right here upon release.",
+      "Celebrating \"Heal Your Thoughts. Change Your Life. It's Your Move\" across New York's Times Square and Nasdaq towers alongside Carla's national speaking and book tour.",
   },
 ];
 
@@ -134,30 +134,39 @@ export function LegacyMediaPlayer() {
           ) : (
             <div className="relative flex h-full w-full flex-col items-center justify-center p-8 text-center">
               <img
-                src="/images/carla-retreat-collage.webp"
-                alt="Carla Wilson speaking on stage and leading guided meditation retreats"
-                className="absolute inset-0 h-full w-full object-cover opacity-30"
+                src="/images/times-square-book-portrait.webp"
+                alt="New York Times Square Nasdaq billboard displaying Carla Wilson, MSW and Heal Your Thoughts. Change Your Life."
+                className="absolute inset-0 h-full w-full object-cover opacity-45"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#08080A] via-[#08080A]/75 to-[#08080A]/60" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#08080A] via-[#08080A]/65 to-[#08080A]/45" />
               <div className="relative z-10 max-w-md space-y-4">
                 <span className="inline-flex items-center gap-2 rounded-full border border-[#C9A44C]/40 bg-[#17171D]/90 px-3.5 py-1 font-mono text-[11px] uppercase tracking-[0.18em] text-[#C9A44C]">
-                  <Television size={14} />
-                  <span>NYC Times Square & TED-Style Reel</span>
+                  <Sparkle size={14} weight="fill" />
+                  <span>NYC Times Square Feature</span>
                 </span>
                 <h4 className="font-display text-2xl sm:text-3xl font-semibold text-[#F5F2EB]">
-                  Times Square Billboard & Stage Footage Coming Soon
+                  Times Square Billboard Campaign Live in Preview
                 </h4>
-                <p className="text-sm text-[#A6A39B] leading-relaxed">
-                  Carla&apos;s book will be featured in New York&apos;s Times Square as part of her publisher campaign. Watch her live Movement Reel below or request her speaker packet.
+                <p className="text-sm text-[#F5F2EB]/85 leading-relaxed">
+                  Explore all four Nasdaq and Times Square billboard visuals on Books &amp; Chapters or watch Carla&apos;s speaking reels in The Tour.
                 </p>
-                <a
-                  href="/services#tour"
-                  data-agent="legacy-jump-to-reel"
-                  className="inline-flex items-center gap-2 rounded-full bg-[#C9A44C] px-5 py-2.5 text-xs font-semibold text-[#08080A] transition-all hover:bg-[#DFBE6F] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A44C]"
-                >
-                  <span>Watch Official Movement Reel</span>
-                  <ArrowUpRight size={14} weight="bold" />
-                </a>
+                <div className="flex flex-wrap justify-center gap-3">
+                  <a
+                    href="/books#times-square"
+                    data-agent="legacy-view-times-square"
+                    className="inline-flex items-center gap-2 rounded-full bg-[#C9A44C] px-5 py-2.5 text-xs font-semibold text-[#08080A] transition-all hover:bg-[#DFBE6F] active:scale-[0.98]"
+                  >
+                    <span>View All 4 Billboards</span>
+                    <ArrowUpRight size={14} weight="bold" />
+                  </a>
+                  <a
+                    href="/services#tour"
+                    data-agent="legacy-jump-to-reel"
+                    className="inline-flex items-center gap-2 rounded-full border border-[#F5F2EB]/25 bg-[#08080A]/80 px-5 py-2.5 text-xs font-semibold text-[#F5F2EB] transition-all hover:border-[#C9A44C]"
+                  >
+                    <span>Watch Speaking Reels</span>
+                  </a>
+                </div>
               </div>
             </div>
           )}
@@ -181,7 +190,7 @@ export function LegacyMediaPlayer() {
         </div>
       </div>
 
-      {/* 4 Instant Credibility Thumbnails (Academy Tribute, Certificate, G-Certified Champions Card, Performance Coach) */}
+      {/* 6 Hardenian Legacy & Credential Thumbnails (Exact 2x3 balanced grid) */}
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
         <button
           type="button"
@@ -206,7 +215,7 @@ export function LegacyMediaPlayer() {
               Academy Tribute
             </span>
             <p className="mt-0.5 truncate text-xs font-semibold text-[#F5F2EB] group-hover:text-[#DFBE6F]">
-              Greg Harden & Carla
+              Greg Harden &amp; Carla
             </p>
             <p className="text-[11px] text-[#A6A39B]">Click to enlarge feature</p>
           </div>
@@ -244,31 +253,89 @@ export function LegacyMediaPlayer() {
 
         <button
           type="button"
-          data-agent="open-g-certified-modal"
+          data-agent="open-legacy-supporters-modal"
           onClick={() =>
             setLightboxImage({
-              src: "/images/hardenian-g-certified-card.webp",
-              alt: "G-Certified Hardenian Gems Academy Legacy of Excellence card featuring Greg Harden, Tom Brady, Michael Phelps, Desmond Howard, and Warde Manuel",
+              src: "/images/hardenian-legacy-supporters.webp",
+              alt: "Official Legacy Supporters of the Hardenian Gem Speaker Certification & Licensing Program: Tom Brady, Michael Phelps, Warde Manuel, Desmond Howard",
               caption:
-                "G-Certified | Hardenian Gems Academy Legacy of Excellence & Direct Booking Card.",
+                "Official Legacy Supporters: Tom Brady, Michael Phelps, Warde Manuel & Desmond Howard.",
             })
           }
           className="group crystal-card flex items-center gap-3.5 rounded-2xl p-3.5 text-left transition-all duration-200 hover:border-[#C9A44C]/50 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A44C]"
         >
           <img
-            src="/images/hardenian-g-certified-card.webp"
-            alt="G-Certified Hardenian Gems Academy card"
-            className="h-14 w-16 shrink-0 rounded-xl object-cover object-center border border-[#F5F2EB]/10"
+            src="/images/hardenian-legacy-supporters.webp"
+            alt="Legacy Supporters Tom Brady, Michael Phelps, Warde Manuel and Desmond Howard"
+            className="h-14 w-16 shrink-0 rounded-xl object-cover object-top border border-[#F5F2EB]/10"
           />
           <div className="min-w-0">
             <span className="inline-flex items-center gap-1 font-mono text-[10px] uppercase tracking-[0.15em] text-[#C9A44C]">
               <Trophy size={12} />
-              <span>G-Certified</span>
+              <span>Official Endorsement</span>
             </span>
             <p className="mt-0.5 truncate text-xs font-semibold text-[#F5F2EB] group-hover:text-[#DFBE6F]">
-              Legacy of Excellence
+              Signed Legacy Supporters
             </p>
-            <p className="text-[11px] text-[#A6A39B]">Click to view roster card</p>
+            <p className="text-[11px] text-[#A6A39B]">Brady, Phelps, Howard &amp; Manuel</p>
+          </div>
+        </button>
+
+        <button
+          type="button"
+          data-agent="open-inaugural-class-modal"
+          onClick={() =>
+            setLightboxImage({
+              src: "/images/hardenian-inaugural-class-box.webp",
+              alt: "Inaugural G-Certified Class: Certificate of Speaker Certification and G-Certified Pin from Hardenian Gems Academy",
+              caption:
+                "Introducing the Inaugural G-Certified Class: Speaker Certification & Legacy Pin Box.",
+            })
+          }
+          className="group crystal-card flex items-center gap-3.5 rounded-2xl p-3.5 text-left transition-all duration-200 hover:border-[#C9A44C]/50 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A44C]"
+        >
+          <img
+            src="/images/hardenian-inaugural-class-box.webp"
+            alt="Inaugural G-Certified Class Certification Box"
+            className="h-14 w-16 shrink-0 rounded-xl object-cover object-center border border-[#F5F2EB]/10"
+          />
+          <div className="min-w-0">
+            <span className="block font-mono text-[10px] uppercase tracking-[0.15em] text-[#C9A44C]">
+              Inaugural Class
+            </span>
+            <p className="mt-0.5 truncate text-xs font-semibold text-[#F5F2EB] group-hover:text-[#DFBE6F]">
+              G-Certified Honor Box
+            </p>
+            <p className="text-[11px] text-[#A6A39B]">Click to inspect certification</p>
+          </div>
+        </button>
+
+        <button
+          type="button"
+          data-agent="open-g-certified-program-modal"
+          onClick={() =>
+            setLightboxImage({
+              src: "/images/hardenian-become-g-certified.webp",
+              alt: "Hardenian Gems Academy: Become G-Certified speaker certification and licensing program",
+              caption:
+                "Hardenian Gems Academy: A speaker certification and licensing experience designed to develop the person behind the voice.",
+            })
+          }
+          className="group crystal-card flex items-center gap-3.5 rounded-2xl p-3.5 text-left transition-all duration-200 hover:border-[#C9A44C]/50 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A44C]"
+        >
+          <img
+            src="/images/hardenian-become-g-certified.webp"
+            alt="Hardenian Gems Academy Become G-Certified crest"
+            className="h-14 w-16 shrink-0 rounded-xl object-cover object-top border border-[#F5F2EB]/10"
+          />
+          <div className="min-w-0">
+            <span className="block font-mono text-[10px] uppercase tracking-[0.15em] text-[#C9A44C]">
+              Speaker Licensing
+            </span>
+            <p className="mt-0.5 truncate text-xs font-semibold text-[#F5F2EB] group-hover:text-[#DFBE6F]">
+              Hardenian Gems Academy
+            </p>
+            <p className="text-[11px] text-[#A6A39B]">Truth, growth &amp; discipline</p>
           </div>
         </button>
 
@@ -296,9 +363,9 @@ export function LegacyMediaPlayer() {
               <span>Performance Coach</span>
             </span>
             <p className="mt-0.5 truncate text-xs font-semibold text-[#F5F2EB] group-hover:text-[#DFBE6F]">
-              GSHA Standard
+              GSHA Quality Standard
             </p>
-            <p className="text-[11px] text-[#A6A39B]">Click to enlarge card</p>
+            <p className="text-[11px] text-[#A6A39B]">Click to enlarge portrait</p>
           </div>
         </button>
       </div>

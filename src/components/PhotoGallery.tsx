@@ -13,9 +13,10 @@ import Link from "next/link";
 
 export type GalleryCategory =
   | "All"
+  | "Times Square & Media"
   | "Portraits & Stage"
   | "Legacy & Credentials"
-  | "Meditation & Tour"
+  | "Meditation & Luxury Travel"
   | "Books & Crystal Queen";
 
 export interface GalleryPhoto {
@@ -28,6 +29,41 @@ export interface GalleryPhoto {
 }
 
 export const GALLERY_PHOTOS: GalleryPhoto[] = [
+  // Times Square & Media (4)
+  {
+    id: "times-square-book-portrait",
+    title: "Nasdaq Tower Book & Chess Showcase",
+    category: "Times Square & Media",
+    src: "/images/times-square-book-portrait.webp",
+    alt: "Times Square Nasdaq digital tower displaying Carla Wilson, MSW, her crystal chess set, and Heal Your Thoughts. Change Your Life. book",
+    caption: "Times Square Nasdaq feature pairing Carla Wilson's portrait, crystal chess pieces, and It's Your Move book edition.",
+  },
+  {
+    id: "times-square-keynote-nasdaq",
+    title: "Nasdaq Keynote Speaker Billboard",
+    category: "Times Square & Media",
+    src: "/images/times-square-keynote-nasdaq.webp",
+    alt: "Times Square Nasdaq tower featuring Carla Wilson speaking with headset microphone: Heal Your Thoughts. Change Your Life. It's Your Move.",
+    caption: "Nasdaq curved tower display highlighting Carla Wilson as Performance Coach, Speaker, Author, and Guided Meditation Facilitator.",
+  },
+  {
+    id: "times-square-queen-nasdaq",
+    title: "Nasdaq Crystal Queen Dual Billboard",
+    category: "Times Square & Media",
+    src: "/images/times-square-queen-nasdaq.webp",
+    alt: "Times Square Nasdaq tower showcasing the golden Queen chess piece alongside Carla Wilson's side billboard portrait",
+    caption: "Dual Times Square billboard presence featuring the illuminated Queen piece and author portrait.",
+  },
+  {
+    id: "times-square-corner-queen",
+    title: "Times Square Corner Tower Feature",
+    category: "Times Square & Media",
+    src: "/images/times-square-corner-queen.webp",
+    alt: "Times Square corner billboard featuring the golden Queen chess piece: Heal Your Thoughts. Change Your Life. It's Your Move.",
+    caption: "From Survival to Self-Mastery: Live Life Unapologetically on the iconic Times Square corner screen.",
+  },
+
+  // Portraits & Stage (7)
   {
     id: "heal-thoughts-keynote",
     title: "Heal Your Thoughts. Change Your Life.",
@@ -53,29 +89,39 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
     caption: "Clean text-free portrait equipped with wireless stage headset for luxury cruise and theater engagements.",
   },
   {
-    id: "guided-meditation-facilitator",
-    title: "Guided Meditation Facilitator",
-    category: "Meditation & Tour",
-    src: "/images/carla-guided-meditation-card.webp",
-    alt: "Carla Wilson, MSW: Guided Meditation Facilitator and Emotional Intelligence Strategist, Find your center. Move with intention.",
-    caption: "Find your center. Move with intention. Core practice centerpiece for guided stillness rooms.",
+    id: "paris-editorial-portrait",
+    title: "Parisian Window Editorial Portrait",
+    category: "Portraits & Stage",
+    src: "/images/carla-paris-portrait.webp",
+    alt: "Carla Wilson, MSW seated in an emerald blazer and champagne satin blouse by a Paris balcony overlooking the Eiffel Tower",
+    caption: "Clean, text-free international lifestyle and speaker portrait.",
+  },
+  {
+    id: "lobby-closeup-portrait",
+    title: "Chandelier Lobby Portrait",
+    category: "Portraits & Stage",
+    src: "/images/carla-portrait-lobby.webp",
+    alt: "Close-up studio portrait of Carla Wilson, MSW wearing a black gold-button blazer and gold wrap blouse",
+    caption: "Executive press and media desk portrait in signature black and gold.",
   },
   {
     id: "the-tour-poster",
     title: "The Tour: Guided Meditation & Strategy",
-    category: "Meditation & Tour",
+    category: "Portraits & Stage",
     src: "/images/carla-the-tour.webp",
     alt: "The Tour poster featuring Carla Wilson, MSW seated in black and gold beside a crystal Queen chess piece",
     caption: "2026 speaking tour identity spanning live workshops, guided meditation salons, and national stages.",
   },
   {
-    id: "performance-coach-queen",
-    title: "Strengthening the Person Behind the Performance",
-    category: "Legacy & Credentials",
-    src: "/images/carla-performance-coach.webp",
-    alt: "Carla Wilson, MSW standing beside a glowing crystal Queen chess piece: Performance Coach and Emotional Intelligence Strategist",
-    caption: "Performance Coach & Emotional Intelligence Strategist portrait honoring the Hardenian coaching philosophy.",
+    id: "world-map-standing",
+    title: "Transformation Through Awareness (Global Map)",
+    category: "Portraits & Stage",
+    src: "/images/carla-standing-world-map.webp",
+    alt: "Carla Wilson, MSW standing in a teal suit in front of an illuminated global map for Emotional Intelligence",
+    caption: "Global speaking and luxury voyage readiness across continents and oceans.",
   },
+
+  // Legacy & Credentials (8)
   {
     id: "sheriff-shadowbox",
     title: "Washtenaw County Sheriff Retirement Shadowbox",
@@ -101,45 +147,97 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
     caption: "Official feature uniting Greg Harden, Tom Brady, Michael Phelps, Desmond Howard, Warde Manuel, and Carla Wilson.",
   },
   {
+    id: "hardenian-legacy-supporters",
+    title: "Official Signature Legacy Supporters",
+    category: "Legacy & Credentials",
+    src: "/images/hardenian-legacy-supporters.webp",
+    alt: "Official signature Legacy Supporters of the Hardenian Gem Speaker Certification and Licensing Program: Tom Brady, Michael Phelps, Warde Manuel, Desmond Howard",
+    caption: "Signed legacy endorsements from Tom Brady, Michael Phelps, Warde Manuel, and Desmond Howard.",
+  },
+  {
+    id: "hardenian-inaugural-class-box",
+    title: "Inaugural G-Certified Class & Honor Box",
+    category: "Legacy & Credentials",
+    src: "/images/hardenian-inaugural-class-box.webp",
+    alt: "Hardenian Gems Academy Inaugural G-Certified Class box containing Certificate of Speaker Certification and G-Certified pin",
+    caption: "Inaugural G-Certified Class: Speaker Certification commitment to truth, work, and continuing the Hardenian legacy.",
+  },
+  {
+    id: "hardenian-become-g-certified",
+    title: "Become G-Certified Speaker Licensing",
+    category: "Legacy & Credentials",
+    src: "/images/hardenian-become-g-certified.webp",
+    alt: "Hardenian Gems Academy crest: Become G-Certified speaker certification and licensing experience",
+    caption: "Speaker certification and licensing experience designed to develop the person behind the voice.",
+  },
+  {
     id: "g-certified-card",
-    title: "G-Certified | Hardenian Gems Academy",
+    title: "G-Certified | Hardenian Gems Academy Card",
     category: "Legacy & Credentials",
     src: "/images/hardenian-g-certified-card.webp",
     alt: "G-Certified Hardenian Gems Academy Legacy of Excellence card with Admissions Review Committee quote and contact information",
     caption: "Admissions Review Committee endorsement and Legacy of Excellence champion roster.",
   },
   {
-    id: "paris-editorial-portrait",
-    title: "Parisian Window Editorial Portrait",
-    category: "Portraits & Stage",
-    src: "/images/carla-paris-portrait.webp",
-    alt: "Carla Wilson, MSW seated in an emerald blazer and champagne satin blouse by a Paris balcony overlooking the Eiffel Tower",
-    caption: "Clean, text-free international lifestyle and speaker portrait.",
+    id: "performance-coach-queen",
+    title: "Strengthening the Person Behind the Performance",
+    category: "Legacy & Credentials",
+    src: "/images/carla-performance-coach.webp",
+    alt: "Carla Wilson, MSW standing beside a glowing crystal Queen chess piece: Performance Coach and Emotional Intelligence Strategist",
+    caption: "Performance Coach & Emotional Intelligence Strategist portrait honoring the Hardenian coaching philosophy.",
+  },
+
+  // Meditation & Luxury Travel (6)
+  {
+    id: "guided-meditation-facilitator",
+    title: "Guided Meditation Facilitator",
+    category: "Meditation & Luxury Travel",
+    src: "/images/carla-guided-meditation-card.webp",
+    alt: "Carla Wilson, MSW: Guided Meditation Facilitator and Emotional Intelligence Strategist, Find your center. Move with intention.",
+    caption: "Find your center. Move with intention. Core practice centerpiece for guided stillness rooms.",
   },
   {
-    id: "lobby-closeup-portrait",
-    title: "Chandelier Lobby Portrait",
-    category: "Portraits & Stage",
-    src: "/images/carla-portrait-lobby.webp",
-    alt: "Close-up studio portrait of Carla Wilson, MSW wearing a black gold-button blazer and gold wrap blouse",
-    caption: "Executive press and media desk portrait in signature black and gold.",
-  },
-  {
-    id: "world-map-standing",
-    title: "Transformation Through Awareness (Global Map)",
-    category: "Meditation & Tour",
-    src: "/images/carla-standing-world-map.webp",
-    alt: "Carla Wilson, MSW standing in a teal suit in front of an illuminated global map for Emotional Intelligence",
-    caption: "Global speaking and luxury voyage readiness across continents and oceans.",
+    id: "paris-guided-meditation-dream-bigger",
+    title: "Guided Meditation: I Teach People How to Dream Bigger",
+    category: "Meditation & Luxury Travel",
+    src: "/images/paris-guided-meditation-dream-bigger.webp",
+    alt: "Carla seated on Paris balcony overlooking illuminated Eiffel Tower beside Your Move and Dream Bigger books and crystal Queen",
+    caption: "Pairing guided meditation stillness with bold personal vision beside Your Move and Dream Bigger volumes.",
   },
   {
     id: "retreat-collage",
     title: "Luxury Wellness, Retreats & Stage Moments",
-    category: "Meditation & Tour",
+    category: "Meditation & Luxury Travel",
     src: "/images/carla-retreat-collage.webp",
     alt: "Four-panel collage showing Carla Wilson leading guided meditation at sunset in Santorini, keynote stage, and group workshops",
     caption: "My Circle Reflects My Growth: guided meditation salons, destination retreats, and live stages.",
   },
+  {
+    id: "paris-balcony-sunset-toast",
+    title: "Paris Sunset Balcony Celebration",
+    category: "Meditation & Luxury Travel",
+    src: "/images/paris-balcony-sunset-toast.webp",
+    alt: "Woman in sun hat and black-and-white resort wrap toasting sunset overlooking the Eiffel Tower",
+    caption: "Clean, text-free luxury lifestyle scene celebrating freedom, renewal, and horizon moments.",
+  },
+  {
+    id: "paris-dreams-meet-reality",
+    title: "This Is Where Dreams Meet Reality",
+    category: "Meditation & Luxury Travel",
+    src: "/images/paris-dreams-meet-reality.webp",
+    alt: "Morning espresso overlooking the Eiffel Tower at sunrise reading This is where dreams meet reality",
+    caption: "Luxury morning reflection visual pairing calm presence with intentional living.",
+  },
+  {
+    id: "paris-started-with-dream",
+    title: "It All Started With a Dream",
+    category: "Meditation & Luxury Travel",
+    src: "/images/paris-started-with-dream.webp",
+    alt: "Twilight Paris balcony overlooking the Eiffel Tower reading It All Started with a Dream",
+    caption: "International voyage and retreat inspiration from Paris twilight.",
+  },
+
+  // Books & Crystal Queen (5)
   {
     id: "your-move-suite-table",
     title: "The Your Move Signature Collection",
@@ -184,9 +282,10 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
 
 const CATEGORIES: GalleryCategory[] = [
   "All",
+  "Times Square & Media",
   "Portraits & Stage",
   "Legacy & Credentials",
-  "Meditation & Tour",
+  "Meditation & Luxury Travel",
   "Books & Crystal Queen",
 ];
 
@@ -324,13 +423,13 @@ export function PhotoGallery() {
       <div className="crystal-card-gold rounded-3xl p-7 sm:p-9 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
         <div className="space-y-2 max-w-2xl">
           <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#C9A44C]">
-            Press Kit & Motion Archives
+            Press Kit &amp; Motion Archives
           </p>
           <h3 className="font-display text-2xl sm:text-3xl font-semibold text-[#F5F2EB]">
             Need High-Resolution Press Photos or Video Footage?
           </h3>
           <p className="text-sm text-[#A6A39B] leading-relaxed">
-            Watch Carla Wilson&apos;s 1-minute Movement Reel on Services &amp; Tour, inspect the CBS 60 Minutes Greg Harden archive on About, or request broadcast media packets directly.
+            Watch Carla Wilson&apos;s speaking reels and yacht deck address on Services &amp; Tour, inspect the CBS 60 Minutes Greg Harden archive on About, or request broadcast media packets directly.
           </p>
         </div>
 
@@ -339,7 +438,7 @@ export function PhotoGallery() {
             href="/services#tour"
             className="inline-flex items-center gap-2 rounded-full border border-[#F5F2EB]/16 bg-[#08080A]/80 px-5 py-3 text-xs font-semibold text-[#F5F2EB] hover:border-[#C9A44C]/50 transition-all"
           >
-            <span>Watch Movement Reel</span>
+            <span>Watch Speaking Reels</span>
           </Link>
           <Link
             href="/contact"

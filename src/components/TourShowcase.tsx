@@ -10,6 +10,39 @@ import {
   MagnifyingGlassPlus,
 } from "@phosphor-icons/react";
 
+const TOUR_REELS = [
+  {
+    id: "movement-reel",
+    label: "Movement Reel",
+    duration: "01:00",
+    src: "/videos/carla-movement-reel.mp4",
+    poster: "/images/carla-stage-mic-throne.webp",
+    title: "Stillness, Mindset & Live Community Impact",
+    caption:
+      "Highlights from the 2026 Toyota Conference, Friends In Deed, and Carla Wilson's Connection Principle philosophy in motion.",
+  },
+  {
+    id: "stage-keynote",
+    label: "Keynote Address",
+    duration: "00:32",
+    src: "/videos/carla-stage-keynote-speech.mp4",
+    poster: "/images/vineyard-stage-poster.webp",
+    title: "Unapologetic Worth & Purpose on Stage",
+    caption:
+      "Spoken affirmation from Carla Wilson: Stand tall, be bold, and let your unique light shine without compromise.",
+  },
+  {
+    id: "global-voyages",
+    label: "Global Voyages",
+    duration: "00:55",
+    src: "/videos/carla-global-voyage-reel.mp4",
+    poster: "/images/global-voyage-poster.webp",
+    title: "Luxury Travel, Retreats & World Stages",
+    caption:
+      "Visual showcase from Amalfi sunset terraces, Paris balconies, Santorini, and open-water luxury decks.",
+  },
+];
+
 const TOUR_POSTERS = [
   {
     id: "the-tour",
@@ -59,43 +92,77 @@ const TOUR_MILESTONES = [
 ];
 
 export function TourShowcase() {
+  const [activeReelId, setActiveReelId] = useState(TOUR_REELS[0].id);
   const [selectedPoster, setSelectedPoster] = useState<(typeof TOUR_POSTERS)[number] | null>(
     null
   );
 
+  const activeReel =
+    TOUR_REELS.find((r) => r.id === activeReelId) || TOUR_REELS[0];
+
   return (
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
-      {/* Left Column: Portrait 9:16 Cinema Video Player for Movement & Tour Reel */}
-      <div className="lg:col-span-5 flex flex-col items-center">
+      {/* Left Column: Portrait 9:16 Cinema Video Player with 3 Selectable Reels */}
+      <div className="lg:col-span-5 flex flex-col items-center space-y-4">
+        <div
+          role="tablist"
+          aria-label="Select video reel"
+          className="flex flex-wrap justify-center gap-2"
+        >
+          {TOUR_REELS.map((reel) => {
+            const selected = reel.id === activeReelId;
+            return (
+              <button
+                key={reel.id}
+                type="button"
+                role="tab"
+                aria-selected={selected}
+                data-agent={`tour-reel-tab-${reel.id}`}
+                onClick={() => setActiveReelId(reel.id)}
+                className={`rounded-full px-3.5 py-1.5 text-[11px] font-mono uppercase tracking-[0.12em] transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A44C] ${
+                  selected
+                    ? "bg-[#C9A44C] text-[#08080A] font-semibold"
+                    : "border border-[#F5F2EB]/14 bg-[#101014] text-[#A6A39B] hover:border-[#C9A44C]/45 hover:text-[#F5F2EB]"
+                }`}
+              >
+                {reel.label}
+              </button>
+            );
+          })}
+        </div>
+
         <div className="w-full max-w-[390px] crystal-card-gold rounded-3xl p-3 sm:p-4 space-y-4">
           <div className="flex items-center justify-between px-2 pt-1">
             <span className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.18em] text-[#C9A44C]">
               <PlayCircle size={16} weight="fill" />
-              <span>Official Movement Reel</span>
+              <span>{activeReel.label}</span>
             </span>
-            <span className="font-mono text-[11px] text-[#A6A39B]">01:00</span>
+            <span className="font-mono text-[11px] text-[#A6A39B]">
+              {activeReel.duration}
+            </span>
           </div>
 
           <div className="relative aspect-[9/16] w-full overflow-hidden rounded-2xl bg-[#08080A] border border-[#C9A44C]/30">
             <video
+              key={activeReel.id}
               controls
               playsInline
               preload="metadata"
-              poster="/images/carla-stage-mic-throne.webp"
+              poster={activeReel.poster}
               data-agent="tour-movement-video"
               className="h-full w-full object-contain bg-[#08080A]"
             >
-              <source src="/videos/carla-movement-reel.mp4" type="video/mp4" />
+              <source src={activeReel.src} type="video/mp4" />
               Your browser does not support embedded video playback.
             </video>
           </div>
 
           <div className="px-2 pb-1 space-y-1">
             <p className="font-display text-xl font-semibold text-[#F5F2EB]">
-              Stillness, Mindset & Live Community Impact
+              {activeReel.title}
             </p>
             <p className="text-xs text-[#A6A39B] leading-relaxed">
-              Highlights from the 2026 Toyota Conference, Friends In Deed, and Carla Wilson&apos;s Connection Principle philosophy in motion.
+              {activeReel.caption}
             </p>
           </div>
         </div>
@@ -106,7 +173,7 @@ export function TourShowcase() {
         <div className="space-y-4">
           <div className="inline-flex items-center gap-2 text-xs font-mono text-[#C9A44C]">
             <CalendarStar size={16} />
-            <span>The Tour • Speaking Appearances & Community Advocacy</span>
+            <span>The Tour • Speaking Appearances &amp; Community Advocacy</span>
           </div>
           <h2 className="font-display text-4xl sm:text-5xl font-semibold tracking-tight leading-[1.08] text-[#F5F2EB]">
             She Didn&apos;t Chase. She Moved With Purpose.
