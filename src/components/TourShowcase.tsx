@@ -103,7 +103,7 @@ const TOUR_POSTERS = [
 const TOUR_MILESTONES = [
   {
     badge: "FEATURED APPEARANCE",
-    title: "2026 Toyota Conference Keynote",
+    title: "2026 Toyota Conference",
     detail:
       "Finding Careers for Returning Citizens and Underserved Populations, uniting justice insight with practical workforce re-entry.",
   },

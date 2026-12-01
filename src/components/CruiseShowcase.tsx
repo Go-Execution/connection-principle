@@ -36,19 +36,19 @@ export function CruiseShowcase() {
             Stage-ready with wireless headset microphone and zero-WiFi guest workshops designed to anchor luxury ocean crossings, wellness decks, corporate conferences, and executive retreats.
           </p>
 
-          {/* Visual Pairing: Emotional Intelligence Passport + Master the Room */}
+          {/* Visual Pairing: Luxury Ocean Cruise Voyage & Observation Lounge */}
           <div className="grid grid-cols-2 gap-4 max-w-md pt-1">
             <div className="crystal-card overflow-hidden rounded-2xl p-1.5">
               <img
-                src="/images/carla-ei-passport.webp"
-                alt="Carla Wilson holding a black and gold passport titled Emotional Intelligence: Your Passport to Transformation"
-                className="aspect-[3/4] w-full rounded-xl object-cover object-top"
+                src="/images/luxury-cruise-voyage.webp"
+                alt="Luxury ocean cruise ship gliding across twilight waters with warm champagne-gold deck illumination"
+                className="aspect-[3/4] w-full rounded-xl object-cover object-center"
               />
             </div>
             <div className="crystal-card overflow-hidden rounded-2xl p-1.5">
               <img
-                src="/images/your-move-master-the-room.webp"
-                alt="YOUR MOVE signature graphic: Master Your Mind. Then Master The Room. Signed Carla"
+                src="/images/luxury-cruise-deck-lounge.webp"
+                alt="Luxury cruise ship sunset observation lounge and teak terrace overlooking the calm golden-hour ocean"
                 className="aspect-[3/4] w-full rounded-xl object-cover object-center"
               />
             </div>

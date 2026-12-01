@@ -50,34 +50,23 @@ export function MeditationShowcase() {
           </div>
         </div>
 
-        {/* 3-Card Meditation & Retreat Visual Strip */}
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
-          <div className="crystal-card overflow-hidden rounded-2xl p-2">
+        {/* Featured Guided Meditation Portrait Card */}
+        <div className="crystal-card overflow-hidden rounded-2xl p-3">
+          <div className="grid grid-cols-1 sm:grid-cols-12 gap-5 items-center">
             <img
               src="/images/carla-guided-meditation-card.webp"
               alt="Carla Wilson, MSW: Guided Meditation Facilitator and Emotional Intelligence Strategist"
-              className="aspect-[3/4] w-full rounded-xl object-cover object-top"
+              className="sm:col-span-5 aspect-[3/4] w-full rounded-xl object-cover object-top"
             />
-          </div>
-          <div className="crystal-card overflow-hidden rounded-2xl p-2">
-            <img
-              src="/images/paris-guided-meditation-dream-bigger.webp"
-              alt="Guided Meditation: I teach people how to Dream Bigger featuring Your Move book and crystal Queen on Paris balcony"
-              className="aspect-[3/4] w-full rounded-xl object-cover object-center"
-            />
-          </div>
-          <div className="crystal-card overflow-hidden rounded-2xl p-2 flex flex-col justify-between">
-            <img
-              src="/images/retreat-santorini-meditation.webp"
-              alt="Carla Wilson leading an outdoor sunset guided meditation retreat"
-              className="aspect-square w-full rounded-xl object-cover"
-            />
-            <div className="p-2.5 space-y-0.5">
-              <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-[#C9A44C]">
-                Retreats
+            <div className="sm:col-span-7 pr-2 space-y-2">
+              <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#C9A44C]">
+                The Art of Stillness • Live Facilitation
               </span>
-              <p className="font-display text-sm font-semibold text-[#F5F2EB] leading-snug">
-                Dream Bigger. Move With Intention.
+              <h3 className="font-display text-2xl font-semibold text-[#F5F2EB] leading-snug">
+                Guided Meditation &amp; Intentional Rest.
+              </h3>
+              <p className="text-xs sm:text-sm text-[#A6A39B] leading-relaxed">
+                Designed for wellness retreats, luxury cruise programming, corporate offsites, and leadership experiences seeking a grounded, restorative close.
               </p>
             </div>
           </div>
