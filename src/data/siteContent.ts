@@ -35,57 +35,107 @@ export interface PublishedBook {
   isExternalPurchase: boolean;
 }
 
+export interface SignatureTopic {
+  number: string;
+  track: "Luxury Cruise & Hospitality" | "Corporate & Professional Development";
+  title: string;
+  description: string;
+  bestFor: string;
+  format: string;
+}
+
+export const YOUR_MOVE_PLATFORM = {
+  eyebrow: "YOUR MOVE • Official Introduction Spring 2027",
+  positioning:
+    "Your Move is Carla Wilson's signature speaking and guest-enrichment platform, helping people navigate change with courage, emotional intelligence, purposeful rest, and decisive action.",
+  campaignVision:
+    "Uniting the website, forthcoming book, professional photography, speaking platform, media appearances, and New York Times Square showcase into one cohesive campaign.",
+  timingStatement:
+    "Spring 2027 marks the official introduction of YOUR MOVE and the next chapter of Carla Wilson's professional work, prioritizing excellence, alignment, and strategic timing over speed.",
+  flexibilityNote:
+    "These audience assignments are proposed recommendations, with full flexibility to customize each experience according to the client's needs.",
+};
+
 export const CREDENTIAL_METRICS = [
   {
     value: "30+ Years",
     label: "Corrections & Clinical MSW",
-    detail: "Retired Washtenaw County Sheriff Corporal (1991 to 2016) & licensed MSW",
+    detail: "Retired Washtenaw County Sheriff Corporal (1991 to 2016) & Master of Social Work",
+  },
+  {
+    value: "Spring 2027",
+    label: "YOUR MOVE Official Launch",
+    detail: "Cohesive campaign uniting book, speaking platform, photography, media & Times Square",
+  },
+  {
+    value: "6 Topics",
+    label: "Signature Speaking Platform",
+    detail: "Curated for luxury cruise hospitality, corporate stages, healthcare & wellness retreats",
   },
   {
     value: "Distinction",
-    label: "Hardenian Gems Academy",
-    detail: "Inaugural Cohort graduate certified in Hardenian Mastery",
-  },
-  {
-    value: "GSHA Role",
-    label: "Continuing the Legacy",
-    detail: "Stepping into the late Greg Harden's personal business role at GSHA Quality Services",
-  },
-  {
-    value: "Times Square",
-    label: "Published Author & Media",
-    detail: "Author of What If I'm Right?, Co-Author of Serving Productive Time & upcoming NYC Times Square feature",
+    label: "Hardenian Evolution & GSHA",
+    detail: "Inaugural Hardenian Gems Academy graduate continuing leadership work at GSHA Quality Services",
   },
 ];
 
-export const CRUISE_PROGRAMS: CruiseProgram[] = [
+export const CRUISE_SIGNATURE_TOPICS: SignatureTopic[] = [
   {
-    code: "SEA DAY 01",
-    title: "Sunrise Crystal Stillness: Guided Breath & Nervous System Reset",
-    format: "45-Min Deck or Lounge Guided Meditation",
-    summary:
-      "A restorative morning meditation sequence designed for luxury voyage guests seeking calm, mental clarity, and presence over open water.",
+    number: "TOPIC 01",
+    track: "Luxury Cruise & Hospitality",
+    title: "The Next Chapter",
+    description:
+      "A warm, practical program for retirement, loss, identity shifts, and life redesign, guiding guests to step into what comes next with clarity and grace.",
+    bestFor: "Luxury hospitality, alumni, and professional associations",
+    format: "60-Min Enrichment Keynote",
   },
   {
-    code: "SEA DAY 02",
-    title: "It's Your Move: Strategy Over Emotion in Life's Next Chapter",
-    format: "60-Min Enrichment Lecture",
-    summary:
-      "Drawing on the Queen Chess philosophy and 30 years of behavioral insight, Carla teaches guests how to pause, read the board, and act with intention.",
+    number: "TOPIC 02",
+    track: "Luxury Cruise & Hospitality",
+    title: "What Does Courage Look Like Now?",
+    description:
+      "For people facing fear, reinvention, or a new season: a reflective, energizing experience about moving forward without waiting to feel fearless.",
+    bestFor: "Cruise guests, women's leadership, and transition audiences",
+    format: "60-Min Main Theater & Q&A",
   },
   {
-    code: "SEA DAY 03",
-    title: "Beyond Survival: Emotional Intelligence & Self-Mastery",
-    format: "60-Min Keynote & Interactive Q&A",
-    summary:
-      "Practical tools for self-awareness, healthy boundaries, and resilient communication rooted in real stories of reinvention and personal truth.",
+    number: "TOPIC 03",
+    track: "Luxury Cruise & Hospitality",
+    title: "The Art of Stillness",
+    description:
+      "Guided meditation and intentional rest for wellness retreats, cruise programming, and leadership experiences that need a restorative close.",
+    bestFor: "Wellness retreats, cruise programming, and leadership closings",
+    format: "45 to 75-Min Guided Session",
+  },
+];
+
+export const CORPORATE_SIGNATURE_TOPICS: SignatureTopic[] = [
+  {
+    number: "TOPIC 04",
+    track: "Corporate & Professional Development",
+    title: "Your Life Is Your Data",
+    description:
+      "A practical emotional-intelligence session on recognizing patterns, regulating responses, and making clearer decisions under everyday pressure.",
+    bestFor: "Corporate, healthcare, and professional-development audiences",
+    format: "60-Min Keynote or Workshop",
   },
   {
-    code: "WORKSHOP",
-    title: "Unplugged Reflection Salon: Stillness, Journaling & Inner Peace",
-    format: "75-Min Small-Group Facilitation (No WiFi Needed)",
-    summary:
-      "A tactile, screen-free group session pairing guided stillness with reflective writing so guests return home renewed.",
+    number: "TOPIC 05",
+    track: "Corporate & Professional Development",
+    title: "The Psychology of High Performance",
+    description:
+      "Carla translates lessons from elite-performance environments into everyday leadership, resilience, and self-management.",
+    bestFor: "Executive teams, leadership conferences, and organizations",
+    format: "60-Min Leadership Keynote",
+  },
+  {
+    number: "TOPIC 06",
+    track: "Corporate & Professional Development",
+    title: "Beyond Survival",
+    description:
+      "For caregivers, service professionals, and leaders who are ready to move from constant coping toward sustainable well-being and fulfillment.",
+    bestFor: "Caregivers, healthcare, public service, and mission-driven leaders",
+    format: "60 to 75-Min Interactive Program",
   },
 ];
 
@@ -188,14 +238,14 @@ export const PUBLISHED_BOOKS: PublishedBook[] = [
   },
   {
     id: "your-move-forthcoming",
-    statusTag: "MANUSCRIPT IN PRODUCTION • NYC TIMES SQUARE FEATURE",
+    statusTag: "SPRING 2027 CAMPAIGN • NYC TIMES SQUARE FEATURE",
     title: "Your Move: Heal Your Thoughts. Change Your Life.",
-    subtitle: "Forthcoming Release (Manuscript Delivered to Publisher)",
+    subtitle: "Forthcoming Release Anchoring the Spring 2027 Official Introduction",
     creditLine: "By Carla Wilson, MSW",
     description:
-      "Carla's newest manuscript has just entered production with her publishing and book marketing team and is slated for an upcoming New York Times Square billboard feature.",
+      "Carla's newest manuscript is in production with her publishing and book marketing team, anchoring the cohesive Spring 2027 introduction of YOUR MOVE alongside her New York Times Square showcase.",
     highlights: [
-      "Manuscript freshly delivered to production and marketing team",
+      "Coordinated with website, speaking platform, photography, and media campaign",
       "Scheduled for a New York Times Square billboard showcase (footage coming soon)",
       "Read early chapter samples below or inquire for bulk event and cruise orders",
     ],
@@ -291,10 +341,10 @@ export const BROADCAST_TOPICS = [
       "Clear, grounded commentary from a retired Sheriff Corporal and MSW on justice reform, behavioral accountability, trauma recovery, and what truly helps individuals rebuild.",
   },
   {
-    outletType: "Sports, Leadership & High-Performance Features",
-    headline: "Strengthening the Person Behind the Performance: Inside the Greg Harden Lineage",
+    outletType: "Leadership, Resilience & High-Performance Features",
+    headline: "The Psychology of High Performance: Strengthening the Person Behind the Role",
     angle:
-      "How the mindset principles that guided Tom Brady and Michael Phelps translate to everyday executives, educators, and communities through GSHA Quality Services.",
+      "How Carla translates lessons from elite-performance environments and her Hardenian training into everyday leadership, emotional resilience, and self-management.",
   },
   {
     outletType: "Wellness, Publishing & NYC Times Square Spotlight",

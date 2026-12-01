@@ -19,24 +19,24 @@ export default function ServicesPage() {
       <Navbar />
       <main>
         <PageHeader
-          eyebrow="Offerings • Guided Meditation • Cruise Enrichment • The Tour"
-          title="Guided Meditation, Luxury Voyages"
-          highlight="& Group Transformation."
-          description="Carla Wilson focuses on what creates deepest collective transformation: guided meditation circles, luxury cruise enrichment series, interactive workshops, lectures, and national tour appearances."
+          eyebrow="YOUR MOVE • Spring 2027 Official Introduction"
+          title="Six Signature Topics for Luxury Voyages,"
+          highlight="Stages & Restorative Retreats."
+          description="Your Move is Carla Wilson's signature speaking and guest-enrichment platform, helping people navigate change with courage, emotional intelligence, purposeful rest, and decisive action."
         />
+
+        <section
+          id="cruise"
+          className="border-b border-[#F5F2EB]/[0.08] bg-[#101014]/60 py-20 lg:py-28"
+        >
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <CruiseShowcase />
+          </div>
+        </section>
 
         <section id="meditation" className="py-20 lg:py-28">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <MeditationShowcase />
-          </div>
-        </section>
-
-        <section
-          id="cruise"
-          className="border-y border-[#F5F2EB]/[0.08] bg-[#101014]/60 py-20 lg:py-28"
-        >
-          <div className="mx-auto max-w-7xl px-6 lg:px-8">
-            <CruiseShowcase />
           </div>
         </section>
 

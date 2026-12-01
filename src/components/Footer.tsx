@@ -68,7 +68,7 @@ export function Footer() {
           <div className="flex flex-wrap items-center gap-5">
             <SocialLinks variant="footer" />
             <span className="font-mono text-[11px] uppercase tracking-[0.16em] text-[#C9A44C]">
-              2026 / 2027 Cruises & Stages Open
+              YOUR MOVE • Spring 2027 Official Introduction
             </span>
           </div>
         </div>

@@ -6,39 +6,49 @@ import {
   AirplaneTilt,
   ArrowUpRight,
   PlayCircle,
+  Briefcase,
+  Sparkle,
 } from "@phosphor-icons/react/dist/ssr";
 import { Reveal } from "@/components/Reveal";
-import { CRUISE_PROGRAMS } from "@/data/siteContent";
+import {
+  CRUISE_SIGNATURE_TOPICS,
+  CORPORATE_SIGNATURE_TOPICS,
+  YOUR_MOVE_PLATFORM,
+} from "@/data/siteContent";
 
 export function CruiseShowcase() {
   return (
-    <div>
-      <Reveal className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center mb-14">
+    <div className="space-y-16">
+      {/* Intro: YOUR MOVE Platform + Luxury Cruise & Hospitality Lead */}
+      <Reveal className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
         <div className="lg:col-span-7 space-y-5">
-          <div className="inline-flex items-center gap-2 text-xs font-mono text-[#C9A44C]">
+          <div className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-[0.16em] text-[#C9A44C]">
             <Compass size={16} />
-            <span>Turnkey Guest Enrichment for World Voyages & Ocean Crossings</span>
+            <span>{YOUR_MOVE_PLATFORM.eyebrow}</span>
           </div>
           <h2 className="font-display text-4xl sm:text-5xl font-semibold tracking-tight leading-[1.08] text-[#F5F2EB]">
-            Curated for Luxury Cruise Ships & Discerning Voyagers.
+            YOUR MOVE Signature Speaking &amp; Luxury Cruise Enrichment.
           </h2>
-          <p className="max-w-[58ch] text-base sm:text-lg text-[#A6A39B] leading-relaxed">
-            Stage-ready with wireless headset microphone and zero-WiFi guest workshops designed to anchor ocean crossings, wellness decks, and main-theater sea days.
+          <p className="max-w-[60ch] text-base sm:text-lg text-[#F5F2EB]/90 leading-relaxed">
+            {YOUR_MOVE_PLATFORM.positioning}
+          </p>
+          <p className="max-w-[60ch] text-sm sm:text-base text-[#A6A39B] leading-relaxed">
+            Stage-ready with wireless headset microphone and zero-WiFi guest workshops designed to anchor luxury ocean crossings, wellness decks, corporate conferences, and executive retreats.
           </p>
 
-          {/* Compact Cruise Visual Pairing (Stage Mic + Sunset Voyage) */}
+          {/* Visual Pairing: Emotional Intelligence Passport + Master the Room */}
           <div className="grid grid-cols-2 gap-4 max-w-md pt-1">
             <div className="crystal-card overflow-hidden rounded-2xl p-1.5">
               <img
-                src="/images/carla-stage-mic-throne.webp"
-                alt="Carla Wilson seated with wireless stage headset microphone beside the crystal Queen piece"
+                src="/images/carla-ei-passport.webp"
+                alt="Carla Wilson holding a black and gold passport titled Emotional Intelligence: Your Passport to Transformation"
                 className="aspect-[3/4] w-full rounded-xl object-cover object-top"
               />
             </div>
             <div className="crystal-card overflow-hidden rounded-2xl p-1.5">
               <img
-                src="/images/paris-balcony-sunset-toast.webp"
-                alt="Luxury sunset toast overlooking the Paris skyline"
+                src="/images/your-move-master-the-room.webp"
+                alt="YOUR MOVE signature graphic: Master Your Mind. Then Master The Room. Signed Carla"
                 className="aspect-[3/4] w-full rounded-xl object-cover object-center"
               />
             </div>
@@ -50,7 +60,7 @@ export function CruiseShowcase() {
               data-agent="cruise-syllabus-cta"
               className="inline-flex items-center gap-2 rounded-full border border-[#C9A44C]/50 bg-[#17171D] px-6 py-3.5 text-sm font-semibold text-[#F5F2EB] transition-all hover:bg-[#C9A44C] hover:text-[#08080A] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A44C]"
             >
-              <span>Request Cruise Enrichment Syllabus</span>
+              <span>Request YOUR MOVE Speaking &amp; Cruise Syllabus</span>
               <ArrowUpRight size={16} weight="bold" />
             </Link>
           </div>
@@ -93,59 +103,136 @@ export function CruiseShowcase() {
         </div>
       </Reveal>
 
-      {/* 4-Card Sea-Day Program Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-        {CRUISE_PROGRAMS.map((prog, idx) => (
-          <Reveal
-            key={prog.code}
-            delay={idx * 0.06}
-            className="crystal-card rounded-3xl p-8 flex flex-col justify-between transition-colors hover:border-[#C9A44C]/40"
-          >
-            <div>
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                <span className="font-mono text-xs uppercase tracking-[0.18em] text-[#C9A44C]">
-                  {prog.code}
-                </span>
-                <span className="rounded-full border border-[#F5F2EB]/10 bg-[#08080A]/70 px-3 py-1 text-xs text-[#A6A39B]">
-                  {prog.format}
-                </span>
-              </div>
-              <h3 className="mt-4 font-display text-2xl font-semibold text-[#F5F2EB] leading-snug">
-                {prog.title}
-              </h3>
-              <p className="mt-3 text-sm sm:text-base text-[#A6A39B] leading-relaxed">
-                {prog.summary}
-              </p>
-            </div>
+      {/* TRACK 1: Featured Luxury Cruise & Hospitality Trio */}
+      <div className="space-y-6">
+        <Reveal className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-[#F5F2EB]/[0.08] pb-5">
+          <div className="space-y-1.5">
+            <p className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.2em] text-[#C9A44C]">
+              <Sparkle size={14} weight="fill" />
+              <span>Featured for Luxury Cruise &amp; Hospitality</span>
+            </p>
+            <h3 className="font-display text-3xl sm:text-4xl font-semibold text-[#F5F2EB]">
+              Voyage, Transition &amp; Restorative Guest Programs
+            </h3>
+          </div>
+          <span className="font-mono text-xs text-[#A6A39B]">
+            3 Signature Sea-Day &amp; Retreat Programs
+          </span>
+        </Reveal>
 
-            <div className="mt-6 pt-4 border-t border-[#F5F2EB]/[0.07] flex items-center gap-2 text-xs text-[#DFBE6F]">
-              <Check size={14} weight="bold" />
-              <span>Adaptable for Theater Stages, Observation Lounges & Wellness Decks</span>
-            </div>
-          </Reveal>
-        ))}
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          {CRUISE_SIGNATURE_TOPICS.map((topic, idx) => (
+            <Reveal
+              key={topic.title}
+              delay={idx * 0.06}
+              className="crystal-card-gold rounded-3xl p-7 flex flex-col justify-between transition-colors hover:border-[#C9A44C]/65"
+            >
+              <div>
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <span className="font-mono text-xs uppercase tracking-[0.18em] text-[#C9A44C]">
+                    {topic.number}
+                  </span>
+                  <span className="rounded-full border border-[#C9A44C]/30 bg-[#08080A]/75 px-3 py-1 text-[11px] text-[#DFBE6F]">
+                    {topic.format}
+                  </span>
+                </div>
+                <h4 className="mt-4 font-display text-2xl font-semibold text-[#F5F2EB] leading-snug">
+                  {topic.title}
+                </h4>
+                <p className="mt-3 text-sm text-[#A6A39B] leading-relaxed">
+                  {topic.description}
+                </p>
+              </div>
+
+              <div className="mt-6 pt-4 border-t border-[#F5F2EB]/[0.08] space-y-1">
+                <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[#C9A44C]">
+                  Best For
+                </p>
+                <p className="text-xs text-[#F5F2EB]/90 flex items-start gap-2">
+                  <Check size={14} weight="bold" className="mt-0.5 shrink-0 text-[#DFBE6F]" />
+                  <span>{topic.bestFor}</span>
+                </p>
+              </div>
+            </Reveal>
+          ))}
+        </div>
       </div>
 
-      {/* Cruise Director Logistics Bar */}
+      {/* TRACK 2: Corporate Speaking & Professional Development Anchor Trio */}
+      <div className="space-y-6">
+        <Reveal className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-[#F5F2EB]/[0.08] pb-5">
+          <div className="space-y-1.5">
+            <p className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.2em] text-[#C9A44C]">
+              <Briefcase size={14} weight="fill" />
+              <span>Corporate Speaking &amp; Professional Development</span>
+            </p>
+            <h3 className="font-display text-3xl sm:text-4xl font-semibold text-[#F5F2EB]">
+              Emotional Intelligence, Leadership &amp; Sustainable Resilience
+            </h3>
+          </div>
+          <span className="font-mono text-xs text-[#A6A39B]">
+            3 Organizational &amp; Conference Anchors
+          </span>
+        </Reveal>
+
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          {CORPORATE_SIGNATURE_TOPICS.map((topic, idx) => (
+            <Reveal
+              key={topic.title}
+              delay={idx * 0.06}
+              className="crystal-card rounded-3xl p-7 flex flex-col justify-between transition-colors hover:border-[#C9A44C]/45"
+            >
+              <div>
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <span className="font-mono text-xs uppercase tracking-[0.18em] text-[#C9A44C]">
+                    {topic.number}
+                  </span>
+                  <span className="rounded-full border border-[#F5F2EB]/10 bg-[#08080A]/75 px-3 py-1 text-[11px] text-[#A6A39B]">
+                    {topic.format}
+                  </span>
+                </div>
+                <h4 className="mt-4 font-display text-2xl font-semibold text-[#F5F2EB] leading-snug">
+                  {topic.title}
+                </h4>
+                <p className="mt-3 text-sm text-[#A6A39B] leading-relaxed">
+                  {topic.description}
+                </p>
+              </div>
+
+              <div className="mt-6 pt-4 border-t border-[#F5F2EB]/[0.08] space-y-1">
+                <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[#C9A44C]">
+                  Best For
+                </p>
+                <p className="text-xs text-[#F5F2EB]/90 flex items-start gap-2">
+                  <Check size={14} weight="bold" className="mt-0.5 shrink-0 text-[#DFBE6F]" />
+                  <span>{topic.bestFor}</span>
+                </p>
+              </div>
+            </Reveal>
+          ))}
+        </div>
+      </div>
+
+      {/* Flexibility Note & Cruise Director Logistics Bar */}
       <Reveal
-        delay={0.15}
-        className="mt-8 crystal-card-gold rounded-2xl p-6 sm:px-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6"
+        delay={0.12}
+        className="crystal-card-gold rounded-2xl p-6 sm:px-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6"
       >
         <div className="flex items-start sm:items-center gap-4">
           <div className="rounded-xl bg-[#C9A44C]/20 p-3 text-[#C9A44C]">
             <AirplaneTilt size={22} />
           </div>
-          <div>
+          <div className="space-y-1">
             <p className="text-sm font-semibold text-[#F5F2EB]">
-              Ready-to-Sail Enrichment Logistics for Cruise Directors
+              Custom-Tailored for Cruise Directors, Conferences &amp; Retreats
             </p>
-            <p className="mt-0.5 text-xs sm:text-sm text-[#A6A39B]">
-              Multi-topic 3 to 10 sea-day repertoire • Unplugged guest reflection sessions • Single wireless lavalier or handheld mic setup • International travel ready.
+            <p className="text-xs sm:text-sm text-[#A6A39B] leading-relaxed">
+              {YOUR_MOVE_PLATFORM.flexibilityNote}
             </p>
           </div>
         </div>
         <span className="shrink-0 font-mono text-xs uppercase tracking-[0.16em] text-[#C9A44C]">
-          2026 / 2027 Sailings Open
+          Spring 2027 Launch • Open Booking
         </span>
       </Reveal>
     </div>

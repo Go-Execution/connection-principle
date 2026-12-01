@@ -39,6 +39,12 @@ const TIMES_SQUARE_BILLBOARDS = [
     src: "/images/times-square-corner-queen.webp",
     alt: "Times Square corner billboard featuring the golden Queen chess piece: Heal Your Thoughts. Change Your Life. It's Your Move.",
   },
+  {
+    id: "ts-nyc-state-of-mind",
+    label: "NYC State of Mind",
+    src: "/images/carla-nyc-state-of-mind.webp",
+    alt: "Carla Wilson on a golden Manhattan street with the Empire State Building behind her: New York is more than a destination, it's a state of mind. YOUR MOVE.",
+  },
 ];
 
 export function StorySampler() {
