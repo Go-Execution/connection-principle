@@ -14,12 +14,22 @@ const TOUR_REELS = [
   {
     id: "movement-reel",
     label: "Movement Reel",
-    duration: "01:00",
-    src: "/videos/carla-movement-reel.mp4",
-    poster: "/images/carla-stage-mic-throne.webp",
-    title: "Stillness, Mindset & Live Community Impact",
+    duration: "00:31",
+    src: "/videos/carla-movement-reel-v2.mp4",
+    poster: "/images/movement-reel-v2-poster.webp",
+    title: "YOUR MOVE: Heal Your Thoughts & Command the Room",
     caption:
-      "Highlights from the 2026 Toyota Conference, Friends In Deed, and Carla Wilson's Connection Principle philosophy in motion.",
+      "Carla Wilson's signature YOUR MOVE showcase uniting Emotional Intelligence, Performance Coaching, and the Crystal Queen philosophy.",
+  },
+  {
+    id: "nourishment-soul",
+    label: "Nourishment for the Soul",
+    duration: "00:22",
+    src: "/videos/carla-nourishment-soul-reel.mp4",
+    poster: "/images/nourishment-soul-poster.webp",
+    title: "Emotional Intelligence: Discover Your Diamonds Within",
+    caption:
+      "Nourishment for the Soul: restorative sunset imagery celebrating calm clarity, inner worth, and international wellness retreats.",
   },
   {
     id: "diamonds-manifesto",
@@ -75,12 +85,12 @@ const TOUR_REELS = [
 
 const TOUR_POSTERS = [
   {
-    id: "the-tour",
-    tag: "2026 TOUR",
-    title: "The Tour: Guided Meditation & Strategy",
-    caption: "National speaking, guided meditation circles, and live workshops.",
-    src: "/images/carla-the-tour.webp",
-    alt: "Carla Wilson, MSW: The Tour, Guided Meditation Facilitator and Emotional Intelligence Strategist",
+    id: "tuscany-winery-gathering",
+    tag: "GUEST EXPERIENCES",
+    title: "Resorts, Wineries & Retreats",
+    caption: "Good Wine, Good Food, Beautiful Life: intimate gatherings in extraordinary destinations.",
+    src: "/images/carla-tuscany-winery-speaking.webp",
+    alt: "Carla Wilson speaking with microphone at a Tuscan winery overlooking golden hills beside a barrel sign reading Good Wine, Good Food, Beautiful Life, Your Move",
   },
   {
     id: "crystal-queen-standing",
@@ -94,7 +104,7 @@ const TOUR_POSTERS = [
     id: "world-stage",
     tag: "GLOBAL REACH",
     title: "Transformation Through Awareness",
-    caption: "Available locally, nationally, and globally across cruises, conferences, and retreats.",
+    caption: "Available locally, nationally, and globally across cruises, resorts, wineries, and retreats.",
     src: "/images/carla-standing-world-map.webp",
     alt: "Carla Wilson, MSW standing in front of an illuminated global map for Emotional Intelligence",
   },
@@ -203,13 +213,13 @@ export function TourShowcase() {
         <div className="space-y-4">
           <div className="inline-flex items-center gap-2 text-xs font-mono text-[#C9A44C]">
             <CalendarStar size={16} />
-            <span>The Tour • Speaking Appearances &amp; Community Advocacy</span>
+            <span>Movement Reels • Speaking Appearances &amp; Community Advocacy</span>
           </div>
           <h2 className="font-display text-4xl sm:text-5xl font-semibold tracking-tight leading-[1.08] text-[#F5F2EB]">
             She Didn&apos;t Chase. She Moved With Purpose.
           </h2>
           <p className="text-base sm:text-lg text-[#A6A39B] leading-relaxed max-w-[60ch]">
-            From national corporate stages like the 2026 Toyota Conference to intimate guided meditation retreats and community re-entry circles, every stop on The Tour invites audiences to shift from survival to strategic self-mastery.
+            From national corporate conferences like the 2026 Toyota Conference to international resorts, wineries, guided meditation retreats, and community re-entry circles, every engagement invites audiences to shift from survival to strategic self-mastery.
           </p>
         </div>
 

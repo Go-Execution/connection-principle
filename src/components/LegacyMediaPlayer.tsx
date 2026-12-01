@@ -132,23 +132,21 @@ export function LegacyMediaPlayer() {
               </div>
             </div>
           ) : (
-            <div className="relative flex h-full w-full flex-col items-center justify-center p-8 text-center">
-              <img
-                src="/images/times-square-book-portrait.webp"
-                alt="New York Times Square Nasdaq billboard displaying Carla Wilson, MSW and Heal Your Thoughts. Change Your Life."
-                className="absolute inset-0 h-full w-full object-cover opacity-45"
+            <div className="relative flex h-full w-full flex-col items-center justify-center p-8 text-center bg-[#08080A]">
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(201,164,76,0.2),transparent_65%)]"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#08080A] via-[#08080A]/65 to-[#08080A]/45" />
               <div className="relative z-10 max-w-md space-y-4">
                 <span className="inline-flex items-center gap-2 rounded-full border border-[#C9A44C]/40 bg-[#17171D]/90 px-3.5 py-1 font-mono text-[11px] uppercase tracking-[0.18em] text-[#C9A44C]">
                   <Sparkle size={14} weight="fill" />
-                  <span>NYC Times Square Feature</span>
+                  <span>NYC Times Square • Coming Soon</span>
                 </span>
                 <h4 className="font-display text-2xl sm:text-3xl font-semibold text-[#F5F2EB]">
-                  Times Square Billboard Campaign Live in Preview
+                  Times Square Showcase Coming Spring 2027
                 </h4>
                 <p className="text-sm text-[#F5F2EB]/85 leading-relaxed">
-                  Explore all four Nasdaq and Times Square billboard visuals on Books &amp; Chapters or watch Carla&apos;s speaking reels in The Tour.
+                  Official New York Times Square visuals and live motion footage will debut as part of the cohesive Spring 2027 YOUR MOVE launch.
                 </p>
                 <div className="flex flex-wrap justify-center gap-3">
                   <a
@@ -156,7 +154,7 @@ export function LegacyMediaPlayer() {
                     data-agent="legacy-view-times-square"
                     className="inline-flex items-center gap-2 rounded-full bg-[#C9A44C] px-5 py-2.5 text-xs font-semibold text-[#08080A] transition-all hover:bg-[#DFBE6F] active:scale-[0.98]"
                   >
-                    <span>View All 4 Billboards</span>
+                    <span>Explore Books &amp; Launch</span>
                     <ArrowUpRight size={14} weight="bold" />
                   </a>
                   <a
@@ -164,7 +162,7 @@ export function LegacyMediaPlayer() {
                     data-agent="legacy-jump-to-reel"
                     className="inline-flex items-center gap-2 rounded-full border border-[#F5F2EB]/25 bg-[#08080A]/80 px-5 py-2.5 text-xs font-semibold text-[#F5F2EB] transition-all hover:border-[#C9A44C]"
                   >
-                    <span>Watch Speaking Reels</span>
+                    <span>Watch Movement Reels</span>
                   </a>
                 </div>
               </div>

@@ -4,13 +4,14 @@ import { Footer } from "@/components/Footer";
 import { PageHeader } from "@/components/PageHeader";
 import { MeditationShowcase } from "@/components/MeditationShowcase";
 import { CruiseShowcase } from "@/components/CruiseShowcase";
+import { GuestExperiencesShowcase } from "@/components/GuestExperiencesShowcase";
 import { TourShowcase } from "@/components/TourShowcase";
 import { Reveal } from "@/components/Reveal";
 
 export const metadata: Metadata = {
-  title: "Services & Tour | Guided Meditation, Luxury Cruises & Keynotes",
+  title: "Services & Guest Experiences | Cruises, Resorts, Wineries & Keynotes",
   description:
-    "Explore Carla Wilson's primary offerings: Guided Meditation Sanctuaries, Luxury Cruise Ship Enrichment programs, yacht deck speaking address, workshops, and The Tour highlight reels.",
+    "Explore Carla Wilson's YOUR MOVE signature speaking topics, Luxury Cruise enrichment, International Guest Experiences for Resorts, Wineries & Retreats, Guided Meditation, and Movement Reels.",
 };
 
 export default function ServicesPage() {
@@ -34,7 +35,16 @@ export default function ServicesPage() {
           </div>
         </section>
 
-        <section id="meditation" className="py-20 lg:py-28">
+        <section
+          id="guest-experiences"
+          className="border-b border-[#F5F2EB]/[0.08] py-20 lg:py-28"
+        >
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <GuestExperiencesShowcase />
+          </div>
+        </section>
+
+        <section id="meditation" className="border-b border-[#F5F2EB]/[0.08] bg-[#101014]/45 py-20 lg:py-28">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <MeditationShowcase />
           </div>

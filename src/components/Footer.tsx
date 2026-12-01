@@ -28,7 +28,7 @@ export function Footer() {
               About
             </Link>
             <Link href="/services" className="text-[#A6A39B] hover:text-[#F5F2EB] transition-colors whitespace-nowrap">
-              Services & Tour
+              Services & Experiences
             </Link>
             <Link href="/books" className="text-[#A6A39B] hover:text-[#F5F2EB] transition-colors whitespace-nowrap">
               Books & Chapters

@@ -13,6 +13,7 @@ import { CrystalDiamondRule } from "@/components/CrystalQueenMark";
 import { EarlyHardenFeature } from "@/components/EarlyHardenFeature";
 import { MeditationShowcase } from "@/components/MeditationShowcase";
 import { CruiseShowcase } from "@/components/CruiseShowcase";
+import { GuestExperiencesShowcase } from "@/components/GuestExperiencesShowcase";
 import { LegacyMediaPlayer } from "@/components/LegacyMediaPlayer";
 import { TourShowcase } from "@/components/TourShowcase";
 import { StorySampler } from "@/components/StorySampler";
@@ -292,9 +293,21 @@ export default function HomePage() {
         </section>
 
         {/* =========================================================
+            SECTION 4.5: INTERNATIONAL GUEST EXPERIENCES (RESORTS, WINERIES & RETREATS)
+           ========================================================= */}
+        <section
+          id="guest-experiences"
+          className="border-b border-[#F5F2EB]/[0.08] py-24 lg:py-32"
+        >
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <GuestExperiencesShowcase />
+          </div>
+        </section>
+
+        {/* =========================================================
             SECTION 5: GUIDED MEDITATION & GROUP FACILITATION SANCTUARY
            ========================================================= */}
-        <section id="meditation" className="border-b border-[#F5F2EB]/[0.08] py-24 lg:py-32">
+        <section id="meditation" className="border-b border-[#F5F2EB]/[0.08] bg-[#101014]/45 py-24 lg:py-32">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <MeditationShowcase />
           </div>
@@ -384,7 +397,7 @@ export default function HomePage() {
         </section>
 
         {/* =========================================================
-            SECTION 7: THE TOUR, CONFERENCES & MOVEMENT VIDEO REEL
+            SECTION 7: MOVEMENT REELS, CONFERENCES & COMMUNITY IMPACT
            ========================================================= */}
         <section
           id="tour"
