@@ -45,14 +45,6 @@ export function Footer() {
         <div className="py-6 flex flex-wrap items-center justify-between gap-4 border-b border-[#F5F2EB]/[0.06] text-sm">
           <div className="flex flex-wrap items-center gap-6">
             <a
-              href="https://a.co/d/0btsX1XG"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-[#DFBE6F] hover:text-[#F5F2EB] transition-colors"
-            >
-              What If I&apos;m Right? on Amazon
-            </a>
-            <a
               href="mailto:carlawilsonmsw@gmail.com"
               className="text-[#F5F2EB] hover:text-[#C9A44C] transition-colors"
             >

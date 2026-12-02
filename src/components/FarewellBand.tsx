@@ -53,7 +53,7 @@ export function FarewellBand() {
                 <img
                   src="/images/carla-farewell-next-move.webp"
                   alt="Carla Wilson raising a champagne toast beside her turquoise Your Move book and crystal Queen chess piece: Here's to your next move and every dream ahead"
-                  className="aspect-[9/14] w-full rounded-2xl object-cover object-center"
+                  className="h-auto w-full block rounded-2xl"
                 />
               </div>
             </div>

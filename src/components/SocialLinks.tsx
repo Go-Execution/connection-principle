@@ -15,10 +15,12 @@ const SOCIAL_ITEMS: SocialItem[] = [
   },
   {
     name: "Instagram",
+    href: "https://www.instagram.com/fisherdancer1933/",
     icon: <FaInstagram className="h-4 w-4" aria-hidden="true" />,
   },
   {
     name: "TikTok",
+    href: "https://www.tiktok.com/@fisherdaner",
     icon: <FaTiktok className="h-4 w-4" aria-hidden="true" />,
   },
 ];
