@@ -185,6 +185,14 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
     caption: "Executive press and media desk portrait in signature black and gold.",
   },
   {
+    id: "cruise-lounge-speaking",
+    title: "Your Move with Coach Carla (Luxury Cruise Lounge)",
+    category: "Meditation & Luxury Travel",
+    src: "/images/carla-cruise-lounge-speaking.webp",
+    alt: "Coach Carla speaking with a microphone inside a luxury cruise ship observation lounge overlooking the ocean beside a Your Move with Coach Carla screen and crystal Queen",
+    caption: "Live luxury cruise enrichment speaking on Emotional Intelligence, Resilience, Purpose, and Well-Being.",
+  },
+  {
     id: "tuscany-winery-speaking",
     title: "Tenuta di Bella Vita Toscana (Winery Gathering)",
     category: "Meditation & Luxury Travel",

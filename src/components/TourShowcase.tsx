@@ -85,12 +85,13 @@ const TOUR_REELS = [
 
 const TOUR_POSTERS = [
   {
-    id: "tuscany-winery-gathering",
-    tag: "GUEST EXPERIENCES",
-    title: "Resorts, Wineries & Retreats",
-    caption: "Good Wine, Good Food, Beautiful Life: intimate gatherings in extraordinary destinations.",
-    src: "/images/carla-tuscany-winery-speaking.webp",
-    alt: "Carla Wilson speaking with microphone at a Tuscan winery overlooking golden hills beside a barrel sign reading Good Wine, Good Food, Beautiful Life, Your Move",
+    id: "cruise-lounge-speaking",
+    tag: "CRUISE ENRICHMENT",
+    title: "Your Move with Coach Carla at Sea",
+    caption: "Live luxury cruise lounge speaking on Emotional Intelligence, Resilience, Purpose, and Well-Being.",
+    src: "/images/carla-cruise-lounge-speaking.webp",
+    alt: "Coach Carla speaking with a microphone inside a luxury cruise ship observation lounge overlooking the ocean beside a Your Move with Coach Carla screen and crystal Queen chess piece",
+    imgPosition: "object-[24%_top]",
   },
   {
     id: "crystal-queen-standing",
@@ -99,6 +100,7 @@ const TOUR_POSTERS = [
     caption: "Standing in strength beside the Crystal Queen chess piece.",
     src: "/images/hero-carla-standing-clean.webp",
     alt: "Carla Wilson, MSW standing in a black suit on a marble chessboard beside a faceted crystal Queen chess piece",
+    imgPosition: "object-top",
   },
   {
     id: "world-stage",
@@ -107,6 +109,7 @@ const TOUR_POSTERS = [
     caption: "Available locally, nationally, and globally across cruises, resorts, wineries, and retreats.",
     src: "/images/carla-standing-world-map.webp",
     alt: "Carla Wilson, MSW standing in front of an illuminated global map for Emotional Intelligence",
+    imgPosition: "object-top",
   },
 ];
 
@@ -260,7 +263,7 @@ export function TourShowcase() {
                 <img
                   src={poster.src}
                   alt={poster.alt}
-                  className="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-[1.03]"
+                  className={`h-full w-full object-cover ${poster.imgPosition} transition-transform duration-300 group-hover:scale-[1.03]`}
                 />
                 <div className="absolute top-2 right-2 rounded-full bg-[#08080A]/80 p-1.5 text-[#DFBE6F] opacity-85 group-hover:opacity-100">
                   <MagnifyingGlassPlus size={14} />

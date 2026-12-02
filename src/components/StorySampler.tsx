@@ -191,7 +191,7 @@ export function StorySampler() {
                 data-agent="times-square-coming-soon-cta"
                 className="inline-flex items-center justify-center gap-2 rounded-full bg-[#C9A44C] px-6 py-3.5 text-xs font-semibold uppercase tracking-[0.12em] text-[#08080A] transition-all hover:bg-[#DFBE6F] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A44C]"
               >
-                <span>What If I Am Right? COMING SOON</span>
+                <span>Coming Soon: Heal Your Thoughts, Change Your Life</span>
                 <ArrowUpRight size={15} weight="bold" />
               </a>
               <a
