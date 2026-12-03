@@ -8,7 +8,7 @@ import { Reveal } from "@/components/Reveal";
 export const metadata: Metadata = {
   title: "Books & Chapter Samples | Carla Wilson, MSW (Carla Bragg Wilson)",
   description:
-    "Read chapter samples and purchase What If I'm Right?: A Book That Celebrates Spiritual Intuition on Amazon, explore Serving Productive Time (Co-Author & Editor Carla Bragg Wilson), and follow Your Move ahead of its New York Times Square feature.",
+    "Read chapter samples and purchase What If I'm Right?: A Book That Celebrates Spiritual Intuition on Amazon, explore Serving Productive Time (Contributing Author & Editor Carla Bragg Wilson), and follow Your Move ahead of its New York Times Square feature.",
 };
 
 export default function BooksPage() {
