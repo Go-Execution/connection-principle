@@ -150,9 +150,9 @@ export default function HomePage() {
               <Reveal className="lg:col-span-5 space-y-5">
                 <div className="crystal-card-gold overflow-hidden rounded-3xl p-2">
                   <img
-                    src="/images/carla-coach-studio-desk.webp"
-                    alt="Carla Wilson, MSW seated in her Your Move with Coach Carla studio surrounded by her books, journal, and crystal Queen chess piece"
-                    className="aspect-[3/4] w-full rounded-[22px] object-cover object-top"
+                    src="/images/carla-studio-headshot-gold.webp"
+                    alt="Executive studio portrait of Carla Wilson, MSW wearing a tailored black blazer with gold buttons and a metallic gold wrap blouse"
+                    className="h-auto w-full block rounded-[22px]"
                   />
                 </div>
 
@@ -245,6 +245,28 @@ export default function HomePage() {
                       </p>
                     </div>
                   ))}
+                </div>
+
+                {/* Coach Carla Studio Companion Card */}
+                <div className="crystal-card overflow-hidden rounded-2xl p-3">
+                  <div className="grid grid-cols-1 sm:grid-cols-12 gap-5 items-center">
+                    <img
+                      src="/images/carla-coach-studio-desk.webp"
+                      alt="Carla Wilson seated in her Your Move with Coach Carla studio surrounded by her books, journal, and crystal Queen chess piece"
+                      className="sm:col-span-5 h-52 w-full rounded-xl object-cover object-top"
+                    />
+                    <div className="sm:col-span-7 pr-3 space-y-2">
+                      <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#C9A44C]">
+                        Your Move with Coach Carla
+                      </span>
+                      <h3 className="font-display text-2xl font-semibold text-[#F5F2EB]">
+                        Emotional Intelligence Is My Superpower.
+                      </h3>
+                      <p className="text-xs sm:text-sm text-[#A6A39B] leading-relaxed">
+                        Uniting three decades of clinical social work, published books, and the Daily Move Journal to help people choose intention over reaction.
+                      </p>
+                    </div>
+                  </div>
                 </div>
               </Reveal>
             </div>

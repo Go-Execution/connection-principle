@@ -73,6 +73,14 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
 
   // Portraits & Stage
   {
+    id: "studio-headshot-gold",
+    title: "Carla Wilson, MSW Executive Studio Portrait",
+    category: "Portraits & Stage",
+    src: "/images/carla-studio-headshot-gold.webp",
+    alt: "Executive studio portrait of Carla Wilson, MSW wearing a tailored black blazer with gold buttons and a metallic gold wrap blouse",
+    caption: "Signature studio headshot representing three decades of clinical authority, authorship, and speaking.",
+  },
+  {
     id: "coach-carla-studio-desk",
     title: "Your Move with Coach Carla Studio",
     category: "Portraits & Stage",

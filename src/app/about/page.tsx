@@ -67,9 +67,9 @@ export default function AboutPage() {
               <Reveal className="lg:col-span-5 space-y-5">
                 <div className="crystal-card-gold overflow-hidden rounded-3xl p-2">
                   <img
-                    src="/images/carla-coach-studio-desk.webp"
-                    alt="Carla Wilson, MSW seated in her Your Move with Coach Carla studio"
-                    className="aspect-[3/4] w-full rounded-[22px] object-cover object-top"
+                    src="/images/carla-studio-headshot-gold.webp"
+                    alt="Executive studio portrait of Carla Wilson, MSW wearing a tailored black blazer with gold buttons and a metallic gold wrap blouse"
+                    className="h-auto w-full block rounded-[22px]"
                   />
                 </div>
 
@@ -115,6 +115,22 @@ export default function AboutPage() {
                     <p className="mt-1 text-xs text-[#A6A39B] leading-relaxed">
                       Official retirement shadowbox preserving her Corporal stripes, badges, and first book{" "}
                       <em className="text-[#F5F2EB]">What If I&apos;m Right?</em>
+                    </p>
+                  </div>
+                </div>
+
+                <div className="crystal-card rounded-2xl p-5 flex items-center gap-4">
+                  <img
+                    src="/images/carla-coach-studio-desk.webp"
+                    alt="Carla Wilson seated in her Your Move with Coach Carla studio"
+                    className="h-24 w-20 shrink-0 rounded-xl object-cover object-top border border-[#C9A44C]/35"
+                  />
+                  <div>
+                    <p className="text-xs font-semibold text-[#DFBE6F]">
+                      Your Move with Coach Carla Studio
+                    </p>
+                    <p className="mt-1 text-xs text-[#A6A39B] leading-relaxed">
+                      Emotional Intelligence strategy, Daily Move reflection, and thirty years of clinical leadership.
                     </p>
                   </div>
                 </div>
