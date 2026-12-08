@@ -119,13 +119,13 @@ export default function AboutPage() {
                   </div>
                 </div>
 
-                <div className="crystal-card rounded-2xl p-5 flex items-center gap-4">
+                <div className="crystal-card rounded-2xl p-4 sm:p-5 grid grid-cols-1 sm:grid-cols-12 gap-4 items-center">
                   <img
                     src="/images/carla-coach-studio-desk.webp"
                     alt="Carla Wilson seated in her Your Move with Coach Carla studio"
-                    className="h-24 w-20 shrink-0 rounded-xl object-cover object-top border border-[#C9A44C]/35"
+                    className="sm:col-span-5 h-auto w-full rounded-xl block border border-[#C9A44C]/35"
                   />
-                  <div>
+                  <div className="sm:col-span-7">
                     <p className="text-xs font-semibold text-[#DFBE6F]">
                       Your Move with Coach Carla Studio
                     </p>

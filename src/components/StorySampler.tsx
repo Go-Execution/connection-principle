@@ -75,7 +75,7 @@ export function StorySampler() {
                   <img
                     src={book.coverImage}
                     alt={book.coverAlt}
-                    className="h-40 w-28 shrink-0 rounded-xl object-cover border border-[#C9A44C]/35 shadow-lg bg-[#08080A]"
+                    className="h-auto w-28 shrink-0 rounded-xl border border-[#C9A44C]/35 shadow-lg bg-[#08080A]"
                   />
                   <div className="space-y-2">
                     <span className="inline-block rounded-full border border-[#C9A44C]/35 bg-[#C9A44C]/10 px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.15em] text-[#DFBE6F]">

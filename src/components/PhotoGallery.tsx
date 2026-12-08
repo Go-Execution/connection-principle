@@ -349,7 +349,15 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
     caption: "International voyage and retreat inspiration from Paris twilight.",
   },
 
-  // Books & Crystal Queen (5)
+  // Books & Crystal Queen (6)
+  {
+    id: "heal-your-thoughts-cover",
+    title: "Heal Your Thoughts. Change Your Life. (Official Cover)",
+    category: "Books & Crystal Queen",
+    src: "/images/cover-heal-your-thoughts.webp",
+    alt: "Official cover of Heal Your Thoughts. Change Your Life.: From Survival to Self-Mastery by Carla Wilson, MSW",
+    caption: "From Survival to Self-Mastery: Master Emotional Intelligence, Live Life Unapologetically. It's Your Move.",
+  },
   {
     id: "your-move-suite-table",
     title: "The Your Move Signature Collection",

@@ -253,7 +253,7 @@ export default function HomePage() {
                     <img
                       src="/images/carla-coach-studio-desk.webp"
                       alt="Carla Wilson seated in her Your Move with Coach Carla studio surrounded by her books, journal, and crystal Queen chess piece"
-                      className="sm:col-span-5 h-52 w-full rounded-xl object-cover object-top"
+                      className="sm:col-span-5 h-auto w-full rounded-xl block"
                     />
                     <div className="sm:col-span-7 pr-3 space-y-2">
                       <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#C9A44C]">
