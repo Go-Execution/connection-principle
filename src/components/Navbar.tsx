@@ -27,14 +27,14 @@ export function Navbar() {
         <Link
           href="/"
           data-agent="nav-brand-home"
-          className="group flex shrink-0 items-center gap-2.5 rounded-lg py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A44C] focus-visible:ring-offset-2 focus-visible:ring-offset-[#08080A]"
+          className="group flex shrink-0 items-center gap-2.5 sm:gap-3 rounded-lg py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A44C] focus-visible:ring-offset-2 focus-visible:ring-offset-[#08080A]"
         >
-          <CrystalQueenMark className="h-9 w-9 shrink-0 transition-transform duration-300 group-hover:scale-[1.04]" />
+          <CrystalQueenMark className="h-11 w-11 sm:h-12 sm:w-12 shrink-0 transition-transform duration-300 group-hover:scale-[1.04]" />
           <div className="flex flex-col">
-            <span className="whitespace-nowrap font-display text-lg sm:text-xl font-semibold tracking-tight text-[#F5F2EB] leading-none">
+            <span className="whitespace-nowrap font-display text-base sm:text-xl font-semibold tracking-tight text-[#F5F2EB] leading-none">
               Connection Principle
             </span>
-            <span className="whitespace-nowrap mt-1 font-mono text-[10px] uppercase tracking-[0.2em] text-[#C9A44C]">
+            <span className="whitespace-nowrap mt-1 font-mono text-[9px] sm:text-[10px] uppercase tracking-[0.18em] sm:tracking-[0.2em] text-[#C9A44C]">
               Carla Wilson, MSW
             </span>
           </div>

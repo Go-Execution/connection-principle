@@ -8,10 +8,10 @@ export function Footer() {
     <footer className="border-t border-[#F5F2EB]/10 bg-[#08080A] py-16">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8 pb-10 border-b border-[#F5F2EB]/[0.08]">
-          <Link href="/" className="flex items-center gap-4 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A44C] rounded-lg">
-            <CrystalQueenMark className="h-11 w-11 shrink-0 transition-transform duration-300 group-hover:scale-[1.04]" />
-            <div>
-              <p className="font-display text-2xl font-semibold text-[#F5F2EB]">
+          <Link href="/" className="flex items-center gap-3.5 sm:gap-4 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A44C] rounded-lg max-w-full">
+            <CrystalQueenMark className="h-14 w-14 sm:h-16 sm:w-16 shrink-0 transition-transform duration-300 group-hover:scale-[1.04]" />
+            <div className="min-w-0">
+              <p className="font-display text-xl sm:text-2xl font-semibold text-[#F5F2EB]">
                 Connection Principle
               </p>
               <p className="text-xs text-[#A6A39B]">
