@@ -193,6 +193,22 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
     caption: "Executive press and media desk portrait in signature black and gold.",
   },
   {
+    id: "carla-in-residence-cruise",
+    title: "Carla Wilson in Residence (Luxury Cruise Deck)",
+    category: "Meditation & Luxury Travel",
+    src: "/images/carla-in-residence-cruise.webp",
+    alt: "Carla Wilson leaning beside a giant faceted crystal Queen chess piece on a luxury ocean deck at sunset: YOUR Move, Take the Next Step Toward the Life You Want.",
+    caption: "Signature visual for cruise enrichment, international speaking, and the Carla Wilson in Residence program.",
+  },
+  {
+    id: "carla-in-residence-flyer",
+    title: "International Speaking & Guest Enrichment One-Sheet",
+    category: "Meditation & Luxury Travel",
+    src: "/images/carla-in-residence-flyer.webp",
+    alt: "Carla Wilson, MSW International Speaking & Guest Enrichment executive flyer introducing Carla Wilson in Residence",
+    caption: "Executive overview highlighting luxury cruise enrichment, wellness retreats, and guest residencies.",
+  },
+  {
     id: "cruise-lounge-speaking",
     title: "Your Move with Coach Carla (Luxury Cruise Lounge)",
     category: "Meditation & Luxury Travel",
@@ -255,8 +271,8 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
     title: "Why Did Greg Harden's Academy Invest in Carla Wilson?",
     category: "Legacy & Credentials",
     src: "/images/hardenian-academy-feature.webp",
-    alt: "Official Hardenian Gems Academy feature showing Greg Harden arm-in-arm with Carla Wilson, live speaking photo, and Legacy of Excellence champions",
-    caption: "1.2K+ hits on Facebook in 72 hours. Official feature uniting Greg Harden, Tom Brady, Michael Phelps, Desmond Howard, Warde Manuel, and Carla Wilson.",
+    alt: "Updated Hardenian Gems Academy feature uniting Greg Harden with Carla Wilson, A Legacy of Excellence champion roster, scannable QR code, and Carla Bragg Wilson contact information",
+    caption: "1.2K+ hits on Facebook in 72 hours. Updated with A Legacy of Excellence directly beneath the committee quote, scannable QR code, and Carla Bragg Wilson contact details.",
   },
   {
     id: "hardenian-legacy-supporters",

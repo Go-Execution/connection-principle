@@ -10,6 +10,7 @@ import {
   Sparkle,
 } from "@phosphor-icons/react/dist/ssr";
 import { Reveal } from "@/components/Reveal";
+import { ResidencySpotlight } from "@/components/ResidencySpotlight";
 import {
   CRUISE_SIGNATURE_TOPICS,
   CORPORATE_SIGNATURE_TOPICS,
@@ -101,6 +102,11 @@ export function CruiseShowcase() {
             </div>
           </div>
         </div>
+      </Reveal>
+
+      {/* CARLA WILSON IN RESIDENCE: International Speaking & Guest Enrichment Spotlight */}
+      <Reveal delay={0.08}>
+        <ResidencySpotlight />
       </Reveal>
 
       {/* TRACK 1: Featured Luxury Cruise & Hospitality Trio */}

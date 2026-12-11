@@ -62,7 +62,7 @@ export function EarlyHardenFeature() {
             >
               <img
                 src="/images/hardenian-academy-feature.webp"
-                alt="Why Did Greg Harden's Academy Invest in Carla Wilson? Featuring Greg Harden, Carla Wilson speaking, and Tom Brady, Michael Phelps, Desmond Howard, Warde Manuel"
+                alt="Why Did Greg Harden's Academy Invest in Carla Wilson? Featuring Greg Harden with Carla Wilson, Committee Quote, A Legacy of Excellence featuring Greg Harden, Tom Brady, Michael Phelps, Desmond Howard, Warde Manuel, QR code, and Carla Bragg Wilson contact details"
                 className="w-full h-auto block rounded-2xl transition-transform duration-500 group-hover:scale-[1.015]"
               />
               <span className="absolute top-3 right-3 inline-flex items-center gap-1.5 rounded-full bg-[#08080A]/85 px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.14em] text-[#DFBE6F]">
@@ -181,7 +181,7 @@ export function EarlyHardenFeature() {
             </div>
             <img
               src="/images/hardenian-academy-feature.webp"
-              alt="Why Did Greg Harden's Academy Invest in Carla Wilson? Feature Poster"
+              alt="Why Did Greg Harden's Academy Invest in Carla Wilson? Featuring Legacy of Excellence, QR code, and Carla Bragg Wilson contact details"
               className="mx-auto max-h-[76dvh] w-auto rounded-2xl object-contain"
             />
           </div>
