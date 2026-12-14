@@ -22,17 +22,22 @@ export function ResidencySpotlight() {
             type="button"
             data-agent="residency-enlarge-cruise"
             onClick={() => setModalImage("cruise")}
-            className="group relative block w-full overflow-hidden rounded-2xl border border-[#C9A44C]/40 bg-[#08080A] p-1.5 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A44C]"
+            className="group block w-full overflow-hidden rounded-2xl border border-[#C9A44C]/40 bg-[#08080A] p-2 text-left transition-colors hover:border-[#C9A44C]/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A44C]"
           >
-            <img
-              src="/images/carla-in-residence-cruise.webp"
-              alt="Carla Wilson leaning beside a giant faceted crystal Queen chess piece on the aft deck of a luxury ocean ship at sunset: YOUR Move, Take the Next Step Toward the Life You Want."
-              className="h-auto w-full block rounded-xl transition-transform duration-500 group-hover:scale-[1.015]"
-            />
-            <span className="absolute top-4 right-4 inline-flex items-center gap-1.5 rounded-full bg-[#08080A]/85 px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.14em] text-[#DFBE6F]">
-              <MagnifyingGlassPlus size={14} />
+            <div className="overflow-hidden rounded-xl">
+              <img
+                src="/images/carla-in-residence-cruise.webp"
+                alt="Carla Wilson leaning beside a giant faceted crystal Queen chess piece on the aft deck of a luxury ocean ship at sunset: YOUR Move, Take the Next Step Toward the Life You Want."
+                className="h-auto w-full block transition-transform duration-500 group-hover:scale-[1.015]"
+              />
+            </div>
+            <div className="flex items-center justify-between gap-2 px-2 pt-2.5 pb-1 font-mono text-[10px] uppercase tracking-[0.14em] text-[#DFBE6F]">
               <span>Carla Wilson in Residence</span>
-            </span>
+              <span className="inline-flex items-center gap-1.5 text-[#C9A44C] group-hover:text-[#DFBE6F]">
+                <MagnifyingGlassPlus size={14} />
+                <span>View Full Size</span>
+              </span>
+            </div>
           </button>
         </div>
 

@@ -58,17 +58,22 @@ export function EarlyHardenFeature() {
               type="button"
               data-agent="early-feature-enlarge-poster"
               onClick={() => setEnlargePoster(true)}
-              className="group relative block w-full overflow-hidden rounded-2xl bg-[#08080A] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A44C]"
+              className="group block w-full overflow-hidden rounded-2xl bg-[#08080A] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A44C]"
             >
-              <img
-                src="/images/hardenian-academy-feature.webp"
-                alt="Why Did Greg Harden's Academy Invest in Carla Wilson? Featuring Greg Harden with Carla Wilson, Committee Quote, A Legacy of Excellence featuring Greg Harden, Tom Brady, Michael Phelps, Desmond Howard, Warde Manuel, QR code, and Carla Bragg Wilson contact details"
-                className="w-full h-auto block rounded-2xl transition-transform duration-500 group-hover:scale-[1.015]"
-              />
-              <span className="absolute top-3 right-3 inline-flex items-center gap-1.5 rounded-full bg-[#08080A]/85 px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.14em] text-[#DFBE6F]">
-                <MagnifyingGlassPlus size={14} />
-                <span>Zoom Feature</span>
-              </span>
+              <div className="overflow-hidden rounded-xl">
+                <img
+                  src="/images/hardenian-academy-feature.webp"
+                  alt="Why Did Greg Harden's Academy Invest in Carla Wilson? Featuring Greg Harden with Carla Wilson, Committee Quote, A Legacy of Excellence featuring Greg Harden, Tom Brady, Michael Phelps, Desmond Howard, Warde Manuel, QR code, and Carla Bragg Wilson contact details"
+                  className="w-full h-auto block transition-transform duration-500 group-hover:scale-[1.015]"
+                />
+              </div>
+              <div className="flex items-center justify-between gap-2 px-2 pt-2.5 pb-1 font-mono text-[10px] uppercase tracking-[0.14em] text-[#DFBE6F]">
+                <span>Hardenian Legacy Feature</span>
+                <span className="inline-flex items-center gap-1.5 text-[#C9A44C] group-hover:text-[#DFBE6F]">
+                  <MagnifyingGlassPlus size={14} />
+                  <span>Zoom Feature</span>
+                </span>
+              </div>
             </button>
           ) : (
             <div className="relative aspect-[9/16] max-h-[620px] w-full overflow-hidden rounded-2xl bg-[#08080A]">
