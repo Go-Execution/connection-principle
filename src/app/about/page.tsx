@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import {
-  Quotes,
   SealCheck,
   ShieldStar,
   ArrowUpRight,
@@ -11,20 +10,17 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { PageHeader } from "@/components/PageHeader";
 import { CrystalDiamondRule } from "@/components/CrystalQueenMark";
-import { EarlyHardenFeature } from "@/components/EarlyHardenFeature";
-import { LegacyMediaPlayer } from "@/components/LegacyMediaPlayer";
 import { Reveal } from "@/components/Reveal";
 import {
   CREDENTIAL_METRICS,
-  LEGACY_CHAMPIONS,
   SELF_MASTERY_PILLARS,
   YOUR_MOVE_PLATFORM,
 } from "@/data/siteContent";
 
 export const metadata: Metadata = {
-  title: "About Carla Wilson, MSW | Independent Vision, 30+ Years Service & Evolution",
+  title: "About Carla Wilson, MSW | Independent Vision, 30+ Years Service & Clinical Foundation",
   description:
-    "Discover the 30-year independent journey of Carla Wilson, MSW (Carla Bragg Wilson): Retired Washtenaw County Sheriff Corporal, founder of Connection Principle and YOUR MOVE (Spring 2027), and Graduate with Distinction from Hardenian Gems Academy.",
+    "Discover the 30-year journey of Carla Wilson, MSW (Carla Bragg Wilson): Retired Washtenaw County Sheriff Corporal, founder of Connection Principle and YOUR MOVE (Spring 2027), author, and guided meditation facilitator.",
 };
 
 export default function AboutPage() {
@@ -139,7 +135,7 @@ export default function AboutPage() {
               <Reveal delay={0.1} className="lg:col-span-7 space-y-8">
                 <div className="space-y-4">
                   <p className="font-mono text-xs uppercase tracking-[0.22em] text-[#C9A44C]">
-                    Independent Foundation • Before the Hardenian Chapter
+                    Thirty Years of Clinical &amp; Frontline Leadership
                   </p>
                   <h2 className="font-display text-3xl sm:text-4xl font-semibold text-[#F5F2EB] leading-tight">
                     Founder of Connection Principle &amp; Creator of YOUR MOVE.
@@ -197,52 +193,6 @@ export default function AboutPage() {
                     </div>
                   </div>
                 </div>
-              </Reveal>
-            </div>
-          </div>
-        </section>
-
-        {/* PART 2: The Greg Harden Connection as a Respected Chapter in Her Professional Evolution */}
-        <section className="border-t border-[#F5F2EB]/[0.08] bg-[#101014]/60 py-20 lg:py-28">
-          <div className="mx-auto max-w-7xl px-6 lg:px-8 space-y-20">
-            <Reveal>
-              <EarlyHardenFeature />
-            </Reveal>
-
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start pt-8 border-t border-[#F5F2EB]/[0.08]">
-              <Reveal className="lg:col-span-5 space-y-6">
-                <p className="font-mono text-xs uppercase tracking-[0.22em] text-[#C9A44C]">
-                  Professional Evolution • Hardenian Gems Academy &amp; GSHA
-                </p>
-                <h2 className="font-display text-4xl font-semibold tracking-tight leading-[1.08] text-[#F5F2EB]">
-                  An Important Chapter in a Thirty-Year Mission.
-                </h2>
-                <p className="text-sm sm:text-base text-[#A6A39B] leading-relaxed">
-                  While Carla&apos;s voice and clinical foundation stand firmly on their own, her graduation with Distinction in the inaugural Hardenian Gems Academy cohort and her leadership role at GSHA Quality Services remain a deeply respected milestone in her professional evolution.
-                </p>
-                <blockquote className="crystal-card-gold rounded-2xl p-6 space-y-3">
-                  <Quotes size={22} weight="fill" className="text-[#C9A44C]" />
-                  <p className="font-display text-xl italic leading-[1.28] pb-1 text-[#F5F2EB]">
-                    &ldquo;Rather than creating a platform, this certification is expected to amplify and expand the impact you are already making in the lives of others.&rdquo;
-                  </p>
-                  <footer className="font-mono text-[11px] uppercase tracking-[0.16em] text-[#C9A44C]">
-                    Hardenian Gems Academy Admissions Review Committee
-                  </footer>
-                </blockquote>
-
-                <div className="divide-y divide-[#F5F2EB]/[0.08] rounded-2xl border border-[#F5F2EB]/[0.08] bg-[#101014] px-5">
-                  {LEGACY_CHAMPIONS.map((person) => (
-                    <div key={person.name} className="py-3 flex items-center justify-between gap-4">
-                      <div>
-                        <p className="text-sm font-semibold text-[#F5F2EB]">{person.name}</p>
-                        <p className="text-xs text-[#A6A39B]">{person.note}</p>
-                      </div>
-                      <span className="shrink-0 text-right font-mono text-[11px] text-[#DFBE6F]">
-                        {person.role}
-                      </span>
-                    </div>
-                  ))}
-                </div>
 
                 <div className="pt-2 flex flex-wrap gap-3">
                   <Link
@@ -259,10 +209,6 @@ export default function AboutPage() {
                     <span>Book Carla for Your Organization</span>
                   </Link>
                 </div>
-              </Reveal>
-
-              <Reveal delay={0.1} className="lg:col-span-7">
-                <LegacyMediaPlayer />
               </Reveal>
             </div>
           </div>

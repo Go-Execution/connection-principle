@@ -59,7 +59,7 @@ const TOUR_REELS = [
     poster: "/images/brand-showcase-poster.webp",
     title: "Heal Your Thoughts. Performance & Legacy",
     caption:
-      "Dynamic visual showcase spanning Performance Coaching, Guided Meditation, Hardenian Legacy, and Self-Mastery.",
+      "Dynamic visual showcase spanning Performance Coaching, Guided Meditation, and Self-Mastery.",
   },
   {
     id: "stage-keynote",
@@ -124,7 +124,7 @@ const TOUR_MILESTONES = [
     badge: "COMMUNITY & LEGACY",
     title: "Friends In Deed & Re-Entry Advocacy",
     detail:
-      "Partnering alongside community leaders and the Hardenian circle to equip families and returning citizens beyond survival.",
+      "Partnering alongside community leaders to equip families and returning citizens beyond survival.",
   },
   {
     badge: "NATIONAL TOUR & RETREATS",

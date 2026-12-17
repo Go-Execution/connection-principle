@@ -70,7 +70,7 @@ export function Footer() {
             © {new Date().getFullYear()} Connection Principle PLLC & Your Move. All rights reserved.
           </p>
           <p>
-            Hardenian Gems Academy Graduate with Distinction • Continuing the Legacy at GSHA Quality Services
+            Retired Washtenaw County Sheriff Corporal (MSW) • Emotional Intelligence & Guided Meditation
           </p>
         </div>
       </div>

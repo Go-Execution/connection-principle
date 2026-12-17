@@ -2,7 +2,6 @@ import React from "react";
 import {
   ArrowUpRight,
   Play,
-  Quotes,
   SealCheck,
   ShieldStar,
   Sparkle,
@@ -10,11 +9,9 @@ import {
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { CrystalDiamondRule } from "@/components/CrystalQueenMark";
-import { EarlyHardenFeature } from "@/components/EarlyHardenFeature";
 import { MeditationShowcase } from "@/components/MeditationShowcase";
 import { CruiseShowcase } from "@/components/CruiseShowcase";
 import { GuestExperiencesShowcase } from "@/components/GuestExperiencesShowcase";
-import { LegacyMediaPlayer } from "@/components/LegacyMediaPlayer";
 import { TourShowcase } from "@/components/TourShowcase";
 import { StorySampler } from "@/components/StorySampler";
 import { BookingConcierge } from "@/components/BookingConcierge";
@@ -23,7 +20,6 @@ import { SocialLinks } from "@/components/SocialLinks";
 import { Reveal } from "@/components/Reveal";
 import {
   CREDENTIAL_METRICS,
-  LEGACY_CHAMPIONS,
   SELF_MASTERY_PILLARS,
   YOUR_MOVE_PLATFORM,
 } from "@/data/siteContent";
@@ -140,8 +136,7 @@ export default function HomePage() {
         </section>
 
         {/* =========================================================
-            SECTION 3: ABOUT CARLA WILSON, MSW & INDEPENDENT IDENTITY
-            (Positioned BEFORE the Greg Harden connection)
+            SECTION 3: ABOUT CARLA WILSON, MSW & CLINICAL FOUNDATION
            ========================================================= */}
         <section id="about" className="border-b border-[#F5F2EB]/[0.08] py-24 lg:py-32">
           <div className="mx-auto max-w-7xl px-6 lg:px-8 space-y-16">
@@ -329,97 +324,14 @@ export default function HomePage() {
         {/* =========================================================
             SECTION 5: GUIDED MEDITATION & GROUP FACILITATION SANCTUARY
            ========================================================= */}
-        <section id="meditation" className="border-b border-[#F5F2EB]/[0.08] bg-[#101014]/45 py-24 lg:py-32">
+        <section id="meditation" className="py-24 lg:py-32">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <MeditationShowcase />
           </div>
         </section>
 
         {/* =========================================================
-            SECTION 6: THE HARDENIAN CHAPTER & PROFESSIONAL EVOLUTION
-            (Positioned AFTER Carla's independent identity & YOUR MOVE)
-           ========================================================= */}
-        <section id="legacy" className="py-24 lg:py-32">
-          <div className="mx-auto max-w-7xl px-6 lg:px-8 space-y-20">
-            <Reveal>
-              <EarlyHardenFeature />
-            </Reveal>
-
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-start pt-8 border-t border-[#F5F2EB]/[0.08]">
-              {/* Left Narrative & Professional Evolution */}
-              <Reveal className="lg:col-span-5 space-y-6">
-                {/* Eyebrow #2 of 3 max on entire page */}
-                <p className="font-mono text-xs uppercase tracking-[0.22em] text-[#C9A44C]">
-                  Professional Evolution • Hardenian Gems Academy &amp; GSHA
-                </p>
-
-                <h2 className="font-display text-4xl sm:text-5xl font-semibold tracking-tight leading-[1.08] text-[#F5F2EB]">
-                  An Honored Chapter in an Independent Journey.
-                </h2>
-
-                <p className="text-base text-[#A6A39B] leading-relaxed">
-                  The Greg Harden connection is an important part of Carla&apos;s professional evolution alongside three decades of her own clinical and public-service leadership. Graduating{" "}
-                  <strong className="text-[#F5F2EB] font-semibold">
-                    with Distinction
-                  </strong>{" "}
-                  in the Inaugural Cohort of the Hardenian Gems Academy and stepping into the late Greg Harden&apos;s personal business role at{" "}
-                  <strong className="text-[#F5F2EB] font-semibold">
-                    GSHA Quality Services
-                  </strong>{" "}
-                  expanded the work she was already leading.
-                </p>
-
-                <p className="text-base text-[#A6A39B] leading-relaxed">
-                  Through this mentorship, Carla studied the high-performance coaching philosophy developed in elite athletic environments and translates those universal principles of truth, accountability, and self-management into everyday leadership and healing.
-                </p>
-
-                {/* Authentic Academy Committee Quote */}
-                <blockquote className="crystal-card-gold rounded-2xl p-6 space-y-3">
-                  <Quotes size={22} weight="fill" className="text-[#C9A44C]" />
-                  <p className="font-display text-xl italic leading-[1.28] pb-1 text-[#F5F2EB]">
-                    &ldquo;Rather than creating a platform, this certification is expected to amplify and expand the impact you are already making in the lives of others.&rdquo;
-                  </p>
-                  <footer className="font-mono text-[11px] uppercase tracking-[0.16em] text-[#C9A44C]">
-                    Hardenian Gems Academy Admissions Review Committee
-                  </footer>
-                </blockquote>
-
-                {/* Historical Context Roster */}
-                <div className="pt-2 space-y-2.5">
-                  <p className="text-xs font-semibold text-[#F5F2EB]">
-                    Historical Context of the Hardenian Coaching Environment:
-                  </p>
-                  <div className="divide-y divide-[#F5F2EB]/[0.08] rounded-2xl border border-[#F5F2EB]/[0.08] bg-[#101014] px-5">
-                    {LEGACY_CHAMPIONS.map((person) => (
-                      <div
-                        key={person.name}
-                        className="py-3 flex items-center justify-between gap-4"
-                      >
-                        <div>
-                          <p className="text-sm font-semibold text-[#F5F2EB]">
-                            {person.name}
-                          </p>
-                          <p className="text-xs text-[#A6A39B]">{person.note}</p>
-                        </div>
-                        <span className="shrink-0 text-right font-mono text-[11px] text-[#DFBE6F]">
-                          {person.role}
-                        </span>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              </Reveal>
-
-              {/* Right Video Documentary Player & Credential Portraits */}
-              <Reveal delay={0.12} className="lg:col-span-7">
-                <LegacyMediaPlayer />
-              </Reveal>
-            </div>
-          </div>
-        </section>
-
-        {/* =========================================================
-            SECTION 7: MOVEMENT REELS, CONFERENCES & COMMUNITY IMPACT
+            SECTION 6: MOVEMENT REELS, CONFERENCES & COMMUNITY IMPACT
            ========================================================= */}
         <section
           id="tour"

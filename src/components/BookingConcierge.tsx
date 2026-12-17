@@ -26,7 +26,7 @@ Founder, Connection Principle | Guided Meditation Facilitator, Speaker & Author
 Email: carlawilsonmsw@gmail.com | Direct: 1 (734) 660-4355 | Base: Ann Arbor / Detroit Metro, MI
 
 • 30+ Years in Human Transformation: Retired Washtenaw County Sheriff Corporal (1991 to 2016) and Master of Social Work (MSW) specializing in guided meditation, emotional intelligence, accountability, re-entry, and personal growth.
-• Hardenian Legacy & GSHA Quality Services: Graduated with Distinction in the Inaugural Cohort of the Hardenian Gems Academy and stepped into the role of the late Greg Harden (legendary performance counselor to 7x Super Bowl Champion Tom Brady and 23x Olympic Gold Medalist Michael Phelps) in his personal business at GSHA Quality Services.
+• International Speaking & Luxury Guest Enrichment (YOUR MOVE): Expanding her YOUR MOVE platform across luxury cruise lines, international resorts, wineries, wellness retreats, and corporate conferences through Carla Wilson in Residence.
 • Published Books & NYC Times Square Feature: Author of "What If I'm Right?: A Book That Celebrates Spiritual Intuition" (https://a.co/d/0btsX1XG), Contributing Author and Editor of "Serving Productive Time" with Tom Lagana (credited as Carla Bragg Wilson), and author of the forthcoming book "Heal Your Thoughts. Change Your Life." slated for a New York Times Square billboard feature.`;
 
 export function BookingConcierge() {

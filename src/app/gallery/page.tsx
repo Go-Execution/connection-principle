@@ -8,7 +8,7 @@ import { Reveal } from "@/components/Reveal";
 export const metadata: Metadata = {
   title: "Photo Gallery | Carla Wilson, MSW (Connection Principle)",
   description:
-    "Browse the complete official visual archive of Carla Wilson, MSW: portraits with the Crystal Queen chess piece, Washtenaw County Sheriff retirement shadowbox, Hardenian Gems Academy honors, guided meditation retreats, and Your Move collection.",
+    "Browse the complete official visual archive of Carla Wilson, MSW: portraits with the Crystal Queen chess piece, Washtenaw County Sheriff retirement shadowbox, luxury cruise enrichment, guided meditation retreats, and Your Move collection.",
 };
 
 export default function GalleryPage() {
@@ -19,8 +19,8 @@ export default function GalleryPage() {
         <PageHeader
           eyebrow="Official Visual Archive • Press Portraits • Credentials • Retreats"
           title="The Carla Wilson"
-          highlight="Editorial & Legacy Gallery."
-          description="Every portrait, Washtenaw County Sheriff and Hardenian Gems Academy credential, guided meditation retreat scene, and Your Move visual feature curated in one place for event organizers, cruise lines, and broadcast producers."
+          highlight="Editorial & Retreat Gallery."
+          description="Every portrait, Washtenaw County Sheriff credential, luxury cruise and international winery appearance, guided meditation retreat scene, and Your Move visual feature curated in one place for event organizers, cruise lines, and broadcast producers."
         />
 
         <section className="py-20 lg:py-28">

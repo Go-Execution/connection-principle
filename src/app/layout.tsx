@@ -31,11 +31,11 @@ const mono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: "Connection Principle | Carla Wilson, MSW | Guided Meditation, Luxury Cruise Speaker & Emotional Intelligence",
   description:
-    "Carla Wilson, MSW: Guided Meditation Facilitator, Luxury Cruise Enrichment Speaker, Emotional Intelligence Strategist, Author of Your Move, and Hardenian Gems Academy Graduate with Distinction leading GSHA Quality Services.",
+    "Carla Wilson, MSW: Guided Meditation Facilitator, Luxury Cruise & International Guest Enrichment Speaker, Emotional Intelligence Strategist, Author, and Retired Washtenaw County Sheriff Corporal.",
   openGraph: {
     title: "Connection Principle | Carla Wilson, MSW",
     description:
-      "Guided Meditation, Luxury Cruise Enrichment, Broadcast Commentary, and Emotional Intelligence Keynotes. Carrying forward the performance legacy at GSHA Quality Services.",
+      "Guided Meditation, Luxury Cruise Enrichment, International Resorts & Wineries, Broadcast Commentary, and Emotional Intelligence Keynotes.",
     type: "website",
   },
 };

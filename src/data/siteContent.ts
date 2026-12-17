@@ -73,9 +73,9 @@ export const CREDENTIAL_METRICS = [
     detail: "Curated for luxury cruise hospitality, corporate stages, healthcare & wellness retreats",
   },
   {
-    value: "Distinction",
-    label: "Hardenian Evolution & GSHA",
-    detail: "Inaugural Hardenian Gems Academy graduate continuing leadership work at GSHA Quality Services",
+    value: "Published",
+    label: "Author & Global Speaker",
+    detail: "Author of What If I'm Right? & forthcoming Heal Your Thoughts. Change Your Life.",
   },
 ];
 
@@ -136,34 +136,6 @@ export const CORPORATE_SIGNATURE_TOPICS: SignatureTopic[] = [
       "For caregivers, service professionals, and leaders who are ready to move from constant coping toward sustainable well-being and fulfillment.",
     bestFor: "Caregivers, healthcare, public service, and mission-driven leaders",
     format: "60 to 75-Min Interactive Program",
-  },
-];
-
-export const LEGACY_CHAMPIONS = [
-  {
-    name: "Greg Harden",
-    role: "Founder, Hardenian Gems Academy",
-    note: "Legendary University of Michigan counselor & performance strategist",
-  },
-  {
-    name: "Tom Brady",
-    role: "7x Super Bowl Champion",
-    note: "Mentored by Greg Harden from Ann Arbor to NFL history",
-  },
-  {
-    name: "Michael Phelps",
-    role: "23x Olympic Gold Medalist",
-    note: "Most decorated Olympian of all time, guided in personal mastery",
-  },
-  {
-    name: "Desmond Howard",
-    role: "Heisman Trophy Winner",
-    note: "Super Bowl XXXI MVP & ESPN College GameDay analyst",
-  },
-  {
-    name: "Warde Manuel",
-    role: "U of M Athletic Director",
-    note: "Championing discipline, truth, growth, and athletic leadership",
   },
 ];
 
@@ -314,18 +286,18 @@ export const SAMPLE_STORIES: SampleStory[] = [
       "Where in your life right now is an old emotion asking you to rush a move that deserves calm strategy?",
   },
   {
-    id: "carrying-the-torch",
+    id: "beyond-survival-control",
     number: "CHAPTER SAMPLE 04",
-    bookTitle: "Forthcoming Manuscript: Beyond Survival & Hardenian Mastery",
+    bookTitle: "Beyond Survival: Emotional Intelligence & Personal Mastery",
     title: "Practice Controlling the One Person You Can Control",
-    subtitle: "Carrying Forward the Hardenian Standard at GSHA Quality Services",
+    subtitle: "Thirty Years of Clinical & Frontline Practice • Carla Wilson, MSW",
     readTime: "4 min sample",
-    setting: "Legacy & Performance Mindset",
+    setting: "Self-Mastery & Accountability",
     purchaseUrl: "/contact",
     purchaseLabel: "Inquire for Speaking & Group Workshops",
     excerpt: [
-      "When Greg Harden looked across a room at an Olympic swimmer, a championship quarterback, or a community leader, he never started with trophies. He started with the person behind the performance. Can you tell yourself the truth? Can you bet on yourself without apology?",
-      "Graduating with distinction in the inaugural Hardenian Gems Academy cohort and stepping into Greg's role at GSHA Quality Services affirmed a truth I had lived for decades: excellence and emotional healing belong in the very same conversation.",
+      "Long before titles or trophies enter the conversation, transformation begins with the person behind the performance. Can you tell yourself the truth? Can you steady your response under pressure and honor your own growth without apology?",
+      "Thirty years in clinical social work and twenty-five years on the front lines inside corrections taught me a truth that holds in every room on earth: excellence and emotional healing belong in the very same conversation.",
       "You cannot control headlines, weather, critics, or other people's choices. The single person on earth within your authority is staring back from your mirror. Train that person in truth, kindness, and discipline, and every room you enter changes.",
     ],
     reflectionPrompt:
@@ -344,7 +316,7 @@ export const BROADCAST_TOPICS = [
     outletType: "Leadership, Resilience & High-Performance Features",
     headline: "The Psychology of High Performance: Strengthening the Person Behind the Role",
     angle:
-      "How Carla translates lessons from elite-performance environments and her Hardenian training into everyday leadership, emotional resilience, and self-management.",
+      "How Carla translates emotional intelligence, resilience, and self-management into everyday leadership for executives, educators, healthcare teams, and organizations.",
   },
   {
     outletType: "Wellness, Publishing & NYC Times Square Spotlight",

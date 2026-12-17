@@ -15,7 +15,7 @@ export type GalleryCategory =
   | "All"
   | "Times Square & Media"
   | "Portraits & Stage"
-  | "Legacy & Credentials"
+  | "Service & Credentials"
   | "Meditation & Luxury Travel"
   | "Books & Crystal Queen";
 
@@ -123,7 +123,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   {
     id: "washtenaw-sheriff-podium-banner",
     title: "Washtenaw County Sheriff Leadership & Service",
-    category: "Legacy & Credentials",
+    category: "Service & Credentials",
     src: "/images/washtenaw-sheriff-podium-banner.webp",
     alt: "Washtenaw County Sheriff podium, mission statement, Michigan patch, and official star seal",
     caption: "Honoring 25 years of sworn service with the Washtenaw County Sheriff's Office (1991 to 2016).",
@@ -131,7 +131,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   {
     id: "washtenaw-sheriff-patch",
     title: "Washtenaw County Sheriff Official Patch",
-    category: "Legacy & Credentials",
+    category: "Service & Credentials",
     src: "/images/washtenaw-sheriff-patch.webp",
     alt: "Official black and gold embroidered Washtenaw County Sheriff Michigan patch",
     caption: "Official Washtenaw County Sheriff Michigan patch representing a quarter-century of frontline public service.",
@@ -249,70 +249,22 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
     caption: "Global speaking and luxury voyage readiness across continents and oceans.",
   },
 
-  // Legacy & Credentials (8)
+  // Service & Credentials
   {
     id: "sheriff-shadowbox",
     title: "Washtenaw County Sheriff Retirement Shadowbox",
-    category: "Legacy & Credentials",
+    category: "Service & Credentials",
     src: "/images/carla-sheriff-shadowbox.webp",
     alt: "Carla Wilson, MSW holding her framed Washtenaw County Sheriff Corporal retirement shadowbox from 1991 to 2016",
     caption: "Twenty-five years of sworn service as Corporal (10-21-91 thru 10-1-16), featuring her badges and book What If I'm Right?",
   },
   {
-    id: "hardenian-certificate",
-    title: "Certificate of Hardenian Mastery",
-    category: "Legacy & Credentials",
-    src: "/images/carla-certificate-full.webp",
-    alt: "Carla Wilson, MSW holding her framed Certificate of Hardenian Mastery and Hardenian Academy Society box",
-    caption: "Inaugural Cohort graduate with Distinction from the Hardenian Gems Academy.",
-  },
-  {
-    id: "hardenian-academy-feature",
-    title: "Why Did Greg Harden's Academy Invest in Carla Wilson?",
-    category: "Legacy & Credentials",
-    src: "/images/hardenian-academy-feature.webp",
-    alt: "Updated Hardenian Gems Academy feature uniting Greg Harden with Carla Wilson, A Legacy of Excellence champion roster, scannable QR code, and Carla Bragg Wilson contact information",
-    caption: "1.2K+ hits on Facebook in 72 hours. Updated with A Legacy of Excellence directly beneath the committee quote, scannable QR code, and Carla Bragg Wilson contact details.",
-  },
-  {
-    id: "hardenian-legacy-supporters",
-    title: "Official Signature Legacy Supporters",
-    category: "Legacy & Credentials",
-    src: "/images/hardenian-legacy-supporters.webp",
-    alt: "Official signature Legacy Supporters of the Hardenian Gem Speaker Certification and Licensing Program: Tom Brady, Michael Phelps, Warde Manuel, Desmond Howard",
-    caption: "Signed legacy endorsements from Tom Brady, Michael Phelps, Warde Manuel, and Desmond Howard.",
-  },
-  {
-    id: "hardenian-inaugural-class-box",
-    title: "Inaugural G-Certified Class & Honor Box",
-    category: "Legacy & Credentials",
-    src: "/images/hardenian-inaugural-class-box.webp",
-    alt: "Hardenian Gems Academy Inaugural G-Certified Class box containing Certificate of Speaker Certification and G-Certified pin",
-    caption: "Inaugural G-Certified Class: Speaker Certification commitment to truth, work, and continuing the Hardenian legacy.",
-  },
-  {
-    id: "hardenian-become-g-certified",
-    title: "Become G-Certified Speaker Licensing",
-    category: "Legacy & Credentials",
-    src: "/images/hardenian-become-g-certified.webp",
-    alt: "Hardenian Gems Academy crest: Become G-Certified speaker certification and licensing experience",
-    caption: "Speaker certification and licensing experience designed to develop the person behind the voice.",
-  },
-  {
-    id: "g-certified-card",
-    title: "G-Certified | Hardenian Gems Academy Card",
-    category: "Legacy & Credentials",
-    src: "/images/hardenian-g-certified-card.webp",
-    alt: "G-Certified Hardenian Gems Academy Legacy of Excellence card with Admissions Review Committee quote and contact information",
-    caption: "Admissions Review Committee endorsement and Legacy of Excellence champion roster.",
-  },
-  {
     id: "performance-coach-queen",
     title: "Strengthening the Person Behind the Performance",
-    category: "Legacy & Credentials",
+    category: "Service & Credentials",
     src: "/images/carla-performance-coach.webp",
     alt: "Carla Wilson, MSW standing beside a glowing crystal Queen chess piece: Performance Coach and Emotional Intelligence Strategist",
-    caption: "Performance Coach & Emotional Intelligence Strategist portrait honoring the Hardenian coaching philosophy.",
+    caption: "Performance Coach & Emotional Intelligence Strategist portrait with the crystal Queen chess piece.",
   },
 
   // Meditation & Luxury Travel (6)
@@ -420,7 +372,7 @@ const CATEGORIES: GalleryCategory[] = [
   "All",
   "Times Square & Media",
   "Portraits & Stage",
-  "Legacy & Credentials",
+  "Service & Credentials",
   "Meditation & Luxury Travel",
   "Books & Crystal Queen",
 ];
@@ -565,7 +517,7 @@ export function PhotoGallery() {
             Need High-Resolution Press Photos or Video Footage?
           </h3>
           <p className="text-sm text-[#A6A39B] leading-relaxed">
-            Watch Carla Wilson&apos;s speaking reels and yacht deck address on Services &amp; Tour, inspect the CBS 60 Minutes Greg Harden archive on About, or request broadcast media packets directly.
+            Watch Carla Wilson&apos;s speaking reels and yacht deck address on Services &amp; Experiences, explore her thirty-year clinical background on About, or request broadcast media packets directly.
           </p>
         </div>
 
